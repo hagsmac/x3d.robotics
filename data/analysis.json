@@ -1,0 +1,2152 @@
+{
+  "home": [
+    0.0,
+    -0.785,
+    0.0,
+    -2.356,
+    0.0,
+    1.571,
+    0.785,
+    0.04
+  ],
+  "joints": [
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link0",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_base_joint",
+      "origin": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "base",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_base_joint\" type=\"fixed\">\n    <parent link=\"base\" />\n    <child link=\"fer_link0\" />\n    <origin rpy=\"0 0 0\" xyz=\"0 0 0\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_base_joint\"\n        {\n            rel physics:body0 = </fer/base>\n            rel physics:body1 = </fer/fer_link0>\n            point3f physics:localPos0 = (0, 0, 0)\n            quatf physics:localRot0 = (1, 0, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_base_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_base_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='0'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"base\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link0\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0 0 0 0 0 1'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_base_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_base_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link0_accelerometer_top",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link0_accelerometer_top_joint",
+      "origin": [
+        0.0,
+        0.0,
+        0.05000000074505806,
+        1.0,
+        0.0,
+        0.0,
+        1.2675908465098473e-6
+      ],
+      "parent": "fer_link0",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link0_accelerometer_top_joint\" type=\"fixed\">\n    <origin rpy=\"3.14159 0 0\" xyz=\"0 0 0.05\" />\n    <parent link=\"fer_link0\" />\n    <child link=\"fer_link0_accelerometer_top\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link0_accelerometer_top_joint\"\n        {\n            rel physics:body0 = </fer/fer_link0>\n            rel physics:body1 = </fer/fer_link0_accelerometer_top>\n            point3f physics:localPos0 = (0, 0, 0.05)\n            quatf physics:localRot0 = (0.0000012675908, 1, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link0_accelerometer_top_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link0_accelerometer_top_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='1'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link0\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link0_accelerometer_top\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0 0.05 1 0 0 0.0000012675908'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link0_accelerometer_top_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link0_accelerometer_top_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link0_accelerometer_bottom",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link0_accelerometer_bottom_joint",
+      "origin": [
+        0.0,
+        0.0,
+        0.05999999865889549,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "fer_link0",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link0_accelerometer_bottom_joint\" type=\"fixed\">\n    <origin rpy=\"0 0 0\" xyz=\"0 0 0.06\" />\n    <parent link=\"fer_link0\" />\n    <child link=\"fer_link0_accelerometer_bottom\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link0_accelerometer_bottom_joint\"\n        {\n            rel physics:body0 = </fer/fer_link0>\n            rel physics:body1 = </fer/fer_link0_accelerometer_bottom>\n            point3f physics:localPos0 = (0, 0, 0.06)\n            quatf physics:localRot0 = (1, 0, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link0_accelerometer_bottom_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link0_accelerometer_bottom_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='2'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link0\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link0_accelerometer_bottom\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0 0.06 0 0 0 1'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link0_accelerometer_bottom_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link0_accelerometer_bottom_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link1_accelerometer_top",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link1_accelerometer_top_joint",
+      "origin": [
+        0.0,
+        -0.10000000149011612,
+        0.0,
+        0.7071080803871155,
+        0.0,
+        0.0,
+        0.7071055173873901
+      ],
+      "parent": "fer_link1",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link1_accelerometer_top_joint\" type=\"fixed\">\n    <origin rpy=\"1.5708 0 0\" xyz=\"0 -0.1 0.0\" />\n    <parent link=\"fer_link1\" />\n    <child link=\"fer_link1_accelerometer_top\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link1_accelerometer_top_joint\"\n        {\n            rel physics:body0 = </fer/fer_link1>\n            rel physics:body1 = </fer/fer_link1_accelerometer_top>\n            point3f physics:localPos0 = (0, -0.1, 0)\n            quatf physics:localRot0 = (0.7071055, 0.7071081, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link1_accelerometer_top_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link1_accelerometer_top_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='3'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link1\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link1_accelerometer_top\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 -0.1 0 0.7071081 0 0 0.7071055'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link1_accelerometer_top_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link1_accelerometer_top_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link1_accelerometer_bottom",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link1_accelerometer_bottom_joint",
+      "origin": [
+        0.0,
+        -0.09000000357627869,
+        0.0,
+        -0.7071080803871155,
+        0.0,
+        0.0,
+        0.7071055173873901
+      ],
+      "parent": "fer_link1",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link1_accelerometer_bottom_joint\" type=\"fixed\">\n    <origin rpy=\"-1.5708 0 0\" xyz=\"0 -0.09 0.0\" />\n    <parent link=\"fer_link1\" />\n    <child link=\"fer_link1_accelerometer_bottom\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link1_accelerometer_bottom_joint\"\n        {\n            rel physics:body0 = </fer/fer_link1>\n            rel physics:body1 = </fer/fer_link1_accelerometer_bottom>\n            point3f physics:localPos0 = (0, -0.09, 0)\n            quatf physics:localRot0 = (0.7071055, -0.7071081, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link1_accelerometer_bottom_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link1_accelerometer_bottom_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='4'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link1\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link1_accelerometer_bottom\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 -0.09 0 -0.7071081 0 0 0.7071055'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link1_accelerometer_bottom_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link1_accelerometer_bottom_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": true,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "child": "fer_link1",
+      "dynamics": {
+        "damping": 0.003,
+        "extra": {
+          "D": "1",
+          "K": "7000",
+          "gear_ratio": "120.0",
+          "motor_inertia": "4.206399e-05",
+          "mu_coulomb": "0",
+          "mu_viscous": "16"
+        },
+        "friction": 0.2
+      },
+      "effort": 87.0,
+      "lower": -2.8973,
+      "mimic": null,
+      "name": "fer_joint1",
+      "origin": [
+        0.0,
+        0.0,
+        0.3330000042915344,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "fer_link0",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_joint1\" type=\"revolute\">\n    <origin rpy=\"0 0 0\" xyz=\"0 0 0.333\" />\n    <parent link=\"fer_link0\" />\n    <child link=\"fer_link1\" />\n    <axis xyz=\"0 0 1\" />\n    <limit effort=\"87.0\" lower=\"-2.8973\" upper=\"2.8973\" velocity=\"2.175\" />\n    <safety_controller k_position=\"100.0\" k_velocity=\"40.0\" soft_lower_limit=\"-2.8973\" soft_upper_limit=\"2.8973\" />\n    <dynamics D=\"1\" K=\"7000\" damping=\"0.003\" friction=\"0.2\" gear_ratio=\"120.0\" motor_inertia=\"4.206399e-05\" mu_coulomb=\"0\" mu_viscous=\"16\" />\n  </joint>",
+        "usd": "        def PhysicsRevoluteJoint \"fer_joint1\" (\n            prepend apiSchemas = [\"PhysicsDriveAPI:angular\"]\n        )\n        {\n            rel physics:body0 = </fer/fer_link0>\n            rel physics:body1 = </fer/fer_link1>\n            point3f physics:localPos0 = (0, 0, 0.333)\n            quatf physics:localRot0 = (1, 0, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_joint1\"\n            custom string x3drobotics:urdf_type = \"revolute\"\n            custom double x3drobotics:position = 0\n            uniform token physics:axis = \"Z\"\n            float physics:lowerLimit = -166.00306198325342\n            float physics:upperLimit = 166.00306198325342\n            float drive:angular:physics:maxForce = 87\n            uniform token drive:angular:physics:type = \"force\"\n            float drive:angular:physics:stiffness = 10000\n            float drive:angular:physics:damping = 100\n            float drive:angular:physics:targetPosition = 0\n            float physxJoint:maxJointVelocity = 124.61832044095404\n            float physxJoint:jointFriction = 0.2\n            custom float x3drobotics:urdf_damping = 0.003\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_joint1\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='5'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"revolute\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link0\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link1\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0 0.333 0 0 0 1'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='0 0 1'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_joint1\"'/>\n<MetadataSet containerField='value' name='urdf.limit'>\n<MetadataDouble containerField='value' name='lower' value='-2.8973'/>\n<MetadataDouble containerField='value' name='upper' value='2.8973'/>\n<MetadataDouble containerField='value' name='effort' value='87'/>\n<MetadataDouble containerField='value' name='velocity' value='2.175'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.dynamics'>\n<MetadataDouble containerField='value' name='damping' value='0.003'/>\n<MetadataDouble containerField='value' name='friction' value='0.2'/>\n<MetadataString containerField='value' name='extra' value='\"D=1\" \"K=7000\" \"gear_ratio=120.0\" \"motor_inertia=4.206399e-05\" \"mu_coulomb=0\" \"mu_viscous=16\"'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.safety_controller'>\n<MetadataDouble containerField='value' name='soft_lower_limit' value='-2.8973'/>\n<MetadataDouble containerField='value' name='soft_upper_limit' value='2.8973'/>\n<MetadataDouble containerField='value' name='k_position' value='100'/>\n<MetadataDouble containerField='value' name='k_velocity' value='40'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "safety": {
+        "soft_lower": -2.8973,
+        "soft_upper": 2.8973
+      },
+      "type": "revolute",
+      "upper": 2.8973,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "Z",
+        "prim": "/fer/joints/fer_joint1"
+      },
+      "velocity": 2.175,
+      "x3d": {
+        "drive": "RB_DRIVE_6665725F6A6F696E7431",
+        "motion": "RB_MOTION_6665725F6A6F696E7431"
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link2_accelerometer_top",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link2_accelerometer_top_joint",
+      "origin": [
+        0.0,
+        -0.12999999523162842,
+        0.0,
+        -0.7071080803871155,
+        0.0,
+        0.0,
+        0.7071055173873901
+      ],
+      "parent": "fer_link2",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link2_accelerometer_top_joint\" type=\"fixed\">\n    <origin rpy=\"-1.5708 0 0\" xyz=\"0 -0.13 0\" />\n    <parent link=\"fer_link2\" />\n    <child link=\"fer_link2_accelerometer_top\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link2_accelerometer_top_joint\"\n        {\n            rel physics:body0 = </fer/fer_link2>\n            rel physics:body1 = </fer/fer_link2_accelerometer_top>\n            point3f physics:localPos0 = (0, -0.13, 0)\n            quatf physics:localRot0 = (0.7071055, -0.7071081, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link2_accelerometer_top_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link2_accelerometer_top_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='6'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link2\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link2_accelerometer_top\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 -0.13 0 -0.7071081 0 0 0.7071055'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link2_accelerometer_top_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link2_accelerometer_top_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link2_accelerometer_bottom",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link2_accelerometer_bottom_joint",
+      "origin": [
+        0.0,
+        -0.14000000059604645,
+        0.0,
+        0.7071080803871155,
+        0.0,
+        0.0,
+        0.7071055173873901
+      ],
+      "parent": "fer_link2",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link2_accelerometer_bottom_joint\" type=\"fixed\">\n    <origin rpy=\"1.5708 0 0\" xyz=\"0 -0.14 0\" />\n    <parent link=\"fer_link2\" />\n    <child link=\"fer_link2_accelerometer_bottom\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link2_accelerometer_bottom_joint\"\n        {\n            rel physics:body0 = </fer/fer_link2>\n            rel physics:body1 = </fer/fer_link2_accelerometer_bottom>\n            point3f physics:localPos0 = (0, -0.14, 0)\n            quatf physics:localRot0 = (0.7071055, 0.7071081, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link2_accelerometer_bottom_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link2_accelerometer_bottom_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='7'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link2\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link2_accelerometer_bottom\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 -0.14 0 0.7071081 0 0 0.7071055'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link2_accelerometer_bottom_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link2_accelerometer_bottom_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": true,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "child": "fer_link2",
+      "dynamics": {
+        "damping": 0.003,
+        "extra": {
+          "D": "1",
+          "K": "7000",
+          "gear_ratio": "120.0",
+          "motor_inertia": "4.206399e-05",
+          "mu_coulomb": "0",
+          "mu_viscous": "16"
+        },
+        "friction": 0.2
+      },
+      "effort": 87.0,
+      "lower": -1.7628,
+      "mimic": null,
+      "name": "fer_joint2",
+      "origin": [
+        0.0,
+        0.0,
+        0.0,
+        -0.7071068286895752,
+        0.0,
+        0.0,
+        0.7071068286895752
+      ],
+      "parent": "fer_link1",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_joint2\" type=\"revolute\">\n    <origin rpy=\"-1.570796326794897 0 0\" xyz=\"0 0 0\" />\n    <parent link=\"fer_link1\" />\n    <child link=\"fer_link2\" />\n    <axis xyz=\"0 0 1\" />\n    <limit effort=\"87.0\" lower=\"-1.7628\" upper=\"1.7628\" velocity=\"2.175\" />\n    <safety_controller k_position=\"100.0\" k_velocity=\"40.0\" soft_lower_limit=\"-1.7628\" soft_upper_limit=\"1.7628\" />\n    <dynamics D=\"1\" K=\"7000\" damping=\"0.003\" friction=\"0.2\" gear_ratio=\"120.0\" motor_inertia=\"4.206399e-05\" mu_coulomb=\"0\" mu_viscous=\"16\" />\n  </joint>",
+        "usd": "        def PhysicsRevoluteJoint \"fer_joint2\" (\n            prepend apiSchemas = [\"PhysicsDriveAPI:angular\"]\n        )\n        {\n            rel physics:body0 = </fer/fer_link1>\n            rel physics:body1 = </fer/fer_link2>\n            point3f physics:localPos0 = (0, 0, 0)\n            quatf physics:localRot0 = (0.7071068, -0.7071068, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_joint2\"\n            custom string x3drobotics:urdf_type = \"revolute\"\n            custom double x3drobotics:position = -0.785\n            uniform token physics:axis = \"Z\"\n            float physics:lowerLimit = -101.00100012566152\n            float physics:upperLimit = 101.00100012566152\n            float drive:angular:physics:maxForce = 87\n            uniform token drive:angular:physics:type = \"force\"\n            float drive:angular:physics:stiffness = 10000\n            float drive:angular:physics:damping = 100\n            float drive:angular:physics:targetPosition = -44.97718691776962\n            float physxJoint:maxJointVelocity = 124.61832044095404\n            float physxJoint:jointFriction = 0.2\n            custom float x3drobotics:urdf_damping = 0.003\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_joint2\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='8'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"revolute\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link1\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link2\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0 0 -0.7071068 0 0 0.7071068'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='0 0 1'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_joint2\"'/>\n<MetadataSet containerField='value' name='urdf.limit'>\n<MetadataDouble containerField='value' name='lower' value='-1.7628'/>\n<MetadataDouble containerField='value' name='upper' value='1.7628'/>\n<MetadataDouble containerField='value' name='effort' value='87'/>\n<MetadataDouble containerField='value' name='velocity' value='2.175'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.dynamics'>\n<MetadataDouble containerField='value' name='damping' value='0.003'/>\n<MetadataDouble containerField='value' name='friction' value='0.2'/>\n<MetadataString containerField='value' name='extra' value='\"D=1\" \"K=7000\" \"gear_ratio=120.0\" \"motor_inertia=4.206399e-05\" \"mu_coulomb=0\" \"mu_viscous=16\"'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.safety_controller'>\n<MetadataDouble containerField='value' name='soft_lower_limit' value='-1.7628'/>\n<MetadataDouble containerField='value' name='soft_upper_limit' value='1.7628'/>\n<MetadataDouble containerField='value' name='k_position' value='100'/>\n<MetadataDouble containerField='value' name='k_velocity' value='40'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "safety": {
+        "soft_lower": -1.7628,
+        "soft_upper": 1.7628
+      },
+      "type": "revolute",
+      "upper": 1.7628,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "Z",
+        "prim": "/fer/joints/fer_joint2"
+      },
+      "velocity": 2.175,
+      "x3d": {
+        "drive": "RB_DRIVE_6665725F6A6F696E7432",
+        "motion": "RB_MOTION_6665725F6A6F696E7432"
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link3_accelerometer_top",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link3_accelerometer_top_joint",
+      "origin": [
+        0.08250000327825546,
+        0.05000000074505806,
+        0.0,
+        -0.7071080803871155,
+        0.0,
+        0.0,
+        0.7071055173873901
+      ],
+      "parent": "fer_link3",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link3_accelerometer_top_joint\" type=\"fixed\">\n    <origin rpy=\"-1.5708 0 0\" xyz=\"0.0825 0.05 0\" />\n    <parent link=\"fer_link3\" />\n    <child link=\"fer_link3_accelerometer_top\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link3_accelerometer_top_joint\"\n        {\n            rel physics:body0 = </fer/fer_link3>\n            rel physics:body1 = </fer/fer_link3_accelerometer_top>\n            point3f physics:localPos0 = (0.0825, 0.05, 0)\n            quatf physics:localRot0 = (0.7071055, -0.7071081, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link3_accelerometer_top_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link3_accelerometer_top_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='9'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link3\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link3_accelerometer_top\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0.0825 0.05 0 -0.7071081 0 0 0.7071055'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link3_accelerometer_top_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link3_accelerometer_top_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link3_accelerometer_bottom",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link3_accelerometer_bottom_joint",
+      "origin": [
+        0.08250000327825546,
+        0.03999999910593033,
+        0.0,
+        0.7071080803871155,
+        0.0,
+        0.0,
+        0.7071055173873901
+      ],
+      "parent": "fer_link3",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link3_accelerometer_bottom_joint\" type=\"fixed\">\n    <origin rpy=\"1.5708 0 0\" xyz=\"0.0825 0.04 0\" />\n    <parent link=\"fer_link3\" />\n    <child link=\"fer_link3_accelerometer_bottom\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link3_accelerometer_bottom_joint\"\n        {\n            rel physics:body0 = </fer/fer_link3>\n            rel physics:body1 = </fer/fer_link3_accelerometer_bottom>\n            point3f physics:localPos0 = (0.0825, 0.04, 0)\n            quatf physics:localRot0 = (0.7071055, 0.7071081, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link3_accelerometer_bottom_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link3_accelerometer_bottom_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='10'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link3\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link3_accelerometer_bottom\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0.0825 0.04 0 0.7071081 0 0 0.7071055'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link3_accelerometer_bottom_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link3_accelerometer_bottom_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": true,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "child": "fer_link3",
+      "dynamics": {
+        "damping": 0.003,
+        "extra": {
+          "D": "1",
+          "K": "7000",
+          "gear_ratio": "120.0",
+          "motor_inertia": "3.211626e-05",
+          "mu_coulomb": "0",
+          "mu_viscous": "16"
+        },
+        "friction": 0.2
+      },
+      "effort": 87.0,
+      "lower": -2.8973,
+      "mimic": null,
+      "name": "fer_joint3",
+      "origin": [
+        0.0,
+        -0.3160000145435333,
+        0.0,
+        0.7071068286895752,
+        0.0,
+        0.0,
+        0.7071068286895752
+      ],
+      "parent": "fer_link2",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_joint3\" type=\"revolute\">\n    <origin rpy=\"1.570796326794897 0 0\" xyz=\"0 -0.316 0\" />\n    <parent link=\"fer_link2\" />\n    <child link=\"fer_link3\" />\n    <axis xyz=\"0 0 1\" />\n    <limit effort=\"87.0\" lower=\"-2.8973\" upper=\"2.8973\" velocity=\"2.175\" />\n    <safety_controller k_position=\"100.0\" k_velocity=\"40.0\" soft_lower_limit=\"-2.8973\" soft_upper_limit=\"2.8973\" />\n    <dynamics D=\"1\" K=\"7000\" damping=\"0.003\" friction=\"0.2\" gear_ratio=\"120.0\" motor_inertia=\"3.211626e-05\" mu_coulomb=\"0\" mu_viscous=\"16\" />\n  </joint>",
+        "usd": "        def PhysicsRevoluteJoint \"fer_joint3\" (\n            prepend apiSchemas = [\"PhysicsDriveAPI:angular\"]\n        )\n        {\n            rel physics:body0 = </fer/fer_link2>\n            rel physics:body1 = </fer/fer_link3>\n            point3f physics:localPos0 = (0, -0.316, 0)\n            quatf physics:localRot0 = (0.7071068, 0.7071068, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_joint3\"\n            custom string x3drobotics:urdf_type = \"revolute\"\n            custom double x3drobotics:position = 0\n            uniform token physics:axis = \"Z\"\n            float physics:lowerLimit = -166.00306198325342\n            float physics:upperLimit = 166.00306198325342\n            float drive:angular:physics:maxForce = 87\n            uniform token drive:angular:physics:type = \"force\"\n            float drive:angular:physics:stiffness = 10000\n            float drive:angular:physics:damping = 100\n            float drive:angular:physics:targetPosition = 0\n            float physxJoint:maxJointVelocity = 124.61832044095404\n            float physxJoint:jointFriction = 0.2\n            custom float x3drobotics:urdf_damping = 0.003\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_joint3\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='11'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"revolute\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link2\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link3\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 -0.316 0 0.7071068 0 0 0.7071068'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='0 0 1'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_joint3\"'/>\n<MetadataSet containerField='value' name='urdf.limit'>\n<MetadataDouble containerField='value' name='lower' value='-2.8973'/>\n<MetadataDouble containerField='value' name='upper' value='2.8973'/>\n<MetadataDouble containerField='value' name='effort' value='87'/>\n<MetadataDouble containerField='value' name='velocity' value='2.175'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.dynamics'>\n<MetadataDouble containerField='value' name='damping' value='0.003'/>\n<MetadataDouble containerField='value' name='friction' value='0.2'/>\n<MetadataString containerField='value' name='extra' value='\"D=1\" \"K=7000\" \"gear_ratio=120.0\" \"motor_inertia=3.211626e-05\" \"mu_coulomb=0\" \"mu_viscous=16\"'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.safety_controller'>\n<MetadataDouble containerField='value' name='soft_lower_limit' value='-2.8973'/>\n<MetadataDouble containerField='value' name='soft_upper_limit' value='2.8973'/>\n<MetadataDouble containerField='value' name='k_position' value='100'/>\n<MetadataDouble containerField='value' name='k_velocity' value='40'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "safety": {
+        "soft_lower": -2.8973,
+        "soft_upper": 2.8973
+      },
+      "type": "revolute",
+      "upper": 2.8973,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "Z",
+        "prim": "/fer/joints/fer_joint3"
+      },
+      "velocity": 2.175,
+      "x3d": {
+        "drive": "RB_DRIVE_6665725F6A6F696E7433",
+        "motion": "RB_MOTION_6665725F6A6F696E7433"
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link4_accelerometer_top",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link4_accelerometer_top_joint",
+      "origin": [
+        -0.08250000327825546,
+        0.05000000074505806,
+        0.0,
+        0.7071080803871155,
+        0.0,
+        0.0,
+        0.7071055173873901
+      ],
+      "parent": "fer_link4",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link4_accelerometer_top_joint\" type=\"fixed\">\n    <origin rpy=\"1.5708 0 0\" xyz=\"-0.0825 0.05 0\" />\n    <parent link=\"fer_link4\" />\n    <child link=\"fer_link4_accelerometer_top\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link4_accelerometer_top_joint\"\n        {\n            rel physics:body0 = </fer/fer_link4>\n            rel physics:body1 = </fer/fer_link4_accelerometer_top>\n            point3f physics:localPos0 = (-0.0825, 0.05, 0)\n            quatf physics:localRot0 = (0.7071055, 0.7071081, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link4_accelerometer_top_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link4_accelerometer_top_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='12'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link4\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link4_accelerometer_top\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='-0.0825 0.05 0 0.7071081 0 0 0.7071055'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link4_accelerometer_top_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link4_accelerometer_top_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link4_accelerometer_bottom",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link4_accelerometer_bottom_joint",
+      "origin": [
+        -0.08250000327825546,
+        0.05999999865889549,
+        0.0,
+        -0.7071080803871155,
+        0.0,
+        0.0,
+        0.7071055173873901
+      ],
+      "parent": "fer_link4",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link4_accelerometer_bottom_joint\" type=\"fixed\">\n    <origin rpy=\"-1.5708 0 0\" xyz=\"-0.0825 0.06 0\" />\n    <parent link=\"fer_link4\" />\n    <child link=\"fer_link4_accelerometer_bottom\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link4_accelerometer_bottom_joint\"\n        {\n            rel physics:body0 = </fer/fer_link4>\n            rel physics:body1 = </fer/fer_link4_accelerometer_bottom>\n            point3f physics:localPos0 = (-0.0825, 0.06, 0)\n            quatf physics:localRot0 = (0.7071055, -0.7071081, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link4_accelerometer_bottom_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link4_accelerometer_bottom_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='13'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link4\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link4_accelerometer_bottom\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='-0.0825 0.06 0 -0.7071081 0 0 0.7071055'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link4_accelerometer_bottom_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link4_accelerometer_bottom_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": true,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "child": "fer_link4",
+      "dynamics": {
+        "damping": 0.003,
+        "extra": {
+          "D": "1",
+          "K": "7000",
+          "gear_ratio": "120.0",
+          "motor_inertia": "3.211626e-05",
+          "mu_coulomb": "0",
+          "mu_viscous": "16"
+        },
+        "friction": 0.2
+      },
+      "effort": 87.0,
+      "lower": -3.0718,
+      "mimic": null,
+      "name": "fer_joint4",
+      "origin": [
+        0.08250000327825546,
+        0.0,
+        0.0,
+        0.7071068286895752,
+        0.0,
+        0.0,
+        0.7071068286895752
+      ],
+      "parent": "fer_link3",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_joint4\" type=\"revolute\">\n    <origin rpy=\"1.570796326794897 0 0\" xyz=\"0.0825 0 0\" />\n    <parent link=\"fer_link3\" />\n    <child link=\"fer_link4\" />\n    <axis xyz=\"0 0 1\" />\n    <limit effort=\"87.0\" lower=\"-3.0718\" upper=\"-0.0698\" velocity=\"2.175\" />\n    <safety_controller k_position=\"100.0\" k_velocity=\"40.0\" soft_lower_limit=\"-3.0718\" soft_upper_limit=\"-0.0698\" />\n    <dynamics D=\"1\" K=\"7000\" damping=\"0.003\" friction=\"0.2\" gear_ratio=\"120.0\" motor_inertia=\"3.211626e-05\" mu_coulomb=\"0\" mu_viscous=\"16\" />\n  </joint>",
+        "usd": "        def PhysicsRevoluteJoint \"fer_joint4\" (\n            prepend apiSchemas = [\"PhysicsDriveAPI:angular\"]\n        )\n        {\n            rel physics:body0 = </fer/fer_link3>\n            rel physics:body1 = </fer/fer_link4>\n            point3f physics:localPos0 = (0.0825, 0, 0)\n            quatf physics:localRot0 = (0.7071068, 0.7071068, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_joint4\"\n            custom string x3drobotics:urdf_type = \"revolute\"\n            custom double x3drobotics:position = -2.356\n            uniform token physics:axis = \"Z\"\n            float physics:lowerLimit = -176.00117550828628\n            float physics:upperLimit = -3.9992454100131463\n            float drive:angular:physics:maxForce = 87\n            uniform token drive:angular:physics:type = \"force\"\n            float drive:angular:physics:stiffness = 10000\n            float drive:angular:physics:damping = 100\n            float drive:angular:physics:targetPosition = -134.98885653282196\n            float physxJoint:maxJointVelocity = 124.61832044095404\n            float physxJoint:jointFriction = 0.2\n            custom float x3drobotics:urdf_damping = 0.003\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_joint4\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='14'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"revolute\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link3\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link4\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0.0825 0 0 0.7071068 0 0 0.7071068'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='0 0 1'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_joint4\"'/>\n<MetadataSet containerField='value' name='urdf.limit'>\n<MetadataDouble containerField='value' name='lower' value='-3.0718'/>\n<MetadataDouble containerField='value' name='upper' value='-0.0698'/>\n<MetadataDouble containerField='value' name='effort' value='87'/>\n<MetadataDouble containerField='value' name='velocity' value='2.175'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.dynamics'>\n<MetadataDouble containerField='value' name='damping' value='0.003'/>\n<MetadataDouble containerField='value' name='friction' value='0.2'/>\n<MetadataString containerField='value' name='extra' value='\"D=1\" \"K=7000\" \"gear_ratio=120.0\" \"motor_inertia=3.211626e-05\" \"mu_coulomb=0\" \"mu_viscous=16\"'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.safety_controller'>\n<MetadataDouble containerField='value' name='soft_lower_limit' value='-3.0718'/>\n<MetadataDouble containerField='value' name='soft_upper_limit' value='-0.0698'/>\n<MetadataDouble containerField='value' name='k_position' value='100'/>\n<MetadataDouble containerField='value' name='k_velocity' value='40'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "safety": {
+        "soft_lower": -3.0718,
+        "soft_upper": -0.0698
+      },
+      "type": "revolute",
+      "upper": -0.0698,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "Z",
+        "prim": "/fer/joints/fer_joint4"
+      },
+      "velocity": 2.175,
+      "x3d": {
+        "drive": "RB_DRIVE_6665725F6A6F696E7434",
+        "motion": "RB_MOTION_6665725F6A6F696E7434"
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link5_accelerometer_top",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link5_accelerometer_top_joint",
+      "origin": [
+        0.0,
+        0.10999999940395355,
+        0.0,
+        -0.7071080803871155,
+        0.0,
+        0.0,
+        0.7071055173873901
+      ],
+      "parent": "fer_link5",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link5_accelerometer_top_joint\" type=\"fixed\">\n    <origin rpy=\"-1.5708 0 0\" xyz=\"0 0.11 0\" />\n    <parent link=\"fer_link5\" />\n    <child link=\"fer_link5_accelerometer_top\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link5_accelerometer_top_joint\"\n        {\n            rel physics:body0 = </fer/fer_link5>\n            rel physics:body1 = </fer/fer_link5_accelerometer_top>\n            point3f physics:localPos0 = (0, 0.11, 0)\n            quatf physics:localRot0 = (0.7071055, -0.7071081, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link5_accelerometer_top_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link5_accelerometer_top_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='15'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link5\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link5_accelerometer_top\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0.11 0 -0.7071081 0 0 0.7071055'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link5_accelerometer_top_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link5_accelerometer_top_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link5_accelerometer_bottom",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_link5_accelerometer_bottom_joint",
+      "origin": [
+        0.0,
+        0.10000000149011612,
+        0.0,
+        0.7071080803871155,
+        0.0,
+        0.0,
+        0.7071055173873901
+      ],
+      "parent": "fer_link5",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_link5_accelerometer_bottom_joint\" type=\"fixed\">\n    <origin rpy=\"1.5708 0 0\" xyz=\"0 0.1 0\" />\n    <parent link=\"fer_link5\" />\n    <child link=\"fer_link5_accelerometer_bottom\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_link5_accelerometer_bottom_joint\"\n        {\n            rel physics:body0 = </fer/fer_link5>\n            rel physics:body1 = </fer/fer_link5_accelerometer_bottom>\n            point3f physics:localPos0 = (0, 0.1, 0)\n            quatf physics:localRot0 = (0.7071055, 0.7071081, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_link5_accelerometer_bottom_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_link5_accelerometer_bottom_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='16'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link5\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link5_accelerometer_bottom\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0.1 0 0.7071081 0 0 0.7071055'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_link5_accelerometer_bottom_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_link5_accelerometer_bottom_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": true,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "child": "fer_link5",
+      "dynamics": {
+        "damping": 0.003,
+        "extra": {
+          "D": "1",
+          "K": "7000",
+          "gear_ratio": "80.0",
+          "motor_inertia": "3.211626e-05",
+          "mu_coulomb": "0",
+          "mu_viscous": "16"
+        },
+        "friction": 0.2
+      },
+      "effort": 12.0,
+      "lower": -2.8973,
+      "mimic": null,
+      "name": "fer_joint5",
+      "origin": [
+        -0.08250000327825546,
+        0.3840000033378601,
+        0.0,
+        -0.7071068286895752,
+        0.0,
+        0.0,
+        0.7071068286895752
+      ],
+      "parent": "fer_link4",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_joint5\" type=\"revolute\">\n    <origin rpy=\"-1.570796326794897 0 0\" xyz=\"-0.0825 0.384 0\" />\n    <parent link=\"fer_link4\" />\n    <child link=\"fer_link5\" />\n    <axis xyz=\"0 0 1\" />\n    <limit effort=\"12.0\" lower=\"-2.8973\" upper=\"2.8973\" velocity=\"2.61\" />\n    <safety_controller k_position=\"100.0\" k_velocity=\"40.0\" soft_lower_limit=\"-2.8973\" soft_upper_limit=\"2.8973\" />\n    <dynamics D=\"1\" K=\"7000\" damping=\"0.003\" friction=\"0.2\" gear_ratio=\"80.0\" motor_inertia=\"3.211626e-05\" mu_coulomb=\"0\" mu_viscous=\"16\" />\n  </joint>",
+        "usd": "        def PhysicsRevoluteJoint \"fer_joint5\" (\n            prepend apiSchemas = [\"PhysicsDriveAPI:angular\"]\n        )\n        {\n            rel physics:body0 = </fer/fer_link4>\n            rel physics:body1 = </fer/fer_link5>\n            point3f physics:localPos0 = (-0.0825, 0.384, 0)\n            quatf physics:localRot0 = (0.7071068, -0.7071068, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_joint5\"\n            custom string x3drobotics:urdf_type = \"revolute\"\n            custom double x3drobotics:position = 0\n            uniform token physics:axis = \"Z\"\n            float physics:lowerLimit = -166.00306198325342\n            float physics:upperLimit = 166.00306198325342\n            float drive:angular:physics:maxForce = 12\n            uniform token drive:angular:physics:type = \"force\"\n            float drive:angular:physics:stiffness = 10000\n            float drive:angular:physics:damping = 100\n            float drive:angular:physics:targetPosition = 0\n            float physxJoint:maxJointVelocity = 149.54198452914486\n            float physxJoint:jointFriction = 0.2\n            custom float x3drobotics:urdf_damping = 0.003\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_joint5\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='17'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"revolute\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link4\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link5\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='-0.0825 0.384 0 -0.7071068 0 0 0.7071068'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='0 0 1'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_joint5\"'/>\n<MetadataSet containerField='value' name='urdf.limit'>\n<MetadataDouble containerField='value' name='lower' value='-2.8973'/>\n<MetadataDouble containerField='value' name='upper' value='2.8973'/>\n<MetadataDouble containerField='value' name='effort' value='12'/>\n<MetadataDouble containerField='value' name='velocity' value='2.61'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.dynamics'>\n<MetadataDouble containerField='value' name='damping' value='0.003'/>\n<MetadataDouble containerField='value' name='friction' value='0.2'/>\n<MetadataString containerField='value' name='extra' value='\"D=1\" \"K=7000\" \"gear_ratio=80.0\" \"motor_inertia=3.211626e-05\" \"mu_coulomb=0\" \"mu_viscous=16\"'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.safety_controller'>\n<MetadataDouble containerField='value' name='soft_lower_limit' value='-2.8973'/>\n<MetadataDouble containerField='value' name='soft_upper_limit' value='2.8973'/>\n<MetadataDouble containerField='value' name='k_position' value='100'/>\n<MetadataDouble containerField='value' name='k_velocity' value='40'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "safety": {
+        "soft_lower": -2.8973,
+        "soft_upper": 2.8973
+      },
+      "type": "revolute",
+      "upper": 2.8973,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "Z",
+        "prim": "/fer/joints/fer_joint5"
+      },
+      "velocity": 2.61,
+      "x3d": {
+        "drive": "RB_DRIVE_6665725F6A6F696E7435",
+        "motion": "RB_MOTION_6665725F6A6F696E7435"
+      }
+    },
+    {
+      "actuated": true,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "child": "fer_link6",
+      "dynamics": {
+        "damping": 0.003,
+        "extra": {
+          "D": "1",
+          "K": "7000",
+          "gear_ratio": "80.0",
+          "motor_inertia": "3.211626e-05",
+          "mu_coulomb": "0",
+          "mu_viscous": "16"
+        },
+        "friction": 0.2
+      },
+      "effort": 12.0,
+      "lower": -0.0175,
+      "mimic": null,
+      "name": "fer_joint6",
+      "origin": [
+        0.0,
+        0.0,
+        0.0,
+        0.7071068286895752,
+        0.0,
+        0.0,
+        0.7071068286895752
+      ],
+      "parent": "fer_link5",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_joint6\" type=\"revolute\">\n    <origin rpy=\"1.570796326794897 0 0\" xyz=\"0 0 0\" />\n    <parent link=\"fer_link5\" />\n    <child link=\"fer_link6\" />\n    <axis xyz=\"0 0 1\" />\n    <limit effort=\"12.0\" lower=\"-0.0175\" upper=\"3.7525\" velocity=\"2.61\" />\n    <safety_controller k_position=\"100.0\" k_velocity=\"40.0\" soft_lower_limit=\"-0.0175\" soft_upper_limit=\"3.7525\" />\n    <dynamics D=\"1\" K=\"7000\" damping=\"0.003\" friction=\"0.2\" gear_ratio=\"80.0\" motor_inertia=\"3.211626e-05\" mu_coulomb=\"0\" mu_viscous=\"16\" />\n  </joint>",
+        "usd": "        def PhysicsRevoluteJoint \"fer_joint6\" (\n            prepend apiSchemas = [\"PhysicsDriveAPI:angular\"]\n        )\n        {\n            rel physics:body0 = </fer/fer_link5>\n            rel physics:body1 = </fer/fer_link6>\n            point3f physics:localPos0 = (0, 0, 0)\n            quatf physics:localRot0 = (0.7071068, 0.7071068, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_joint6\"\n            custom string x3drobotics:urdf_type = \"revolute\"\n            custom double x3drobotics:position = 1.571\n            uniform token physics:axis = \"Z\"\n            float physics:lowerLimit = -1.0026761414789407\n            float physics:upperLimit = 215.0024126228414\n            float drive:angular:physics:maxForce = 12\n            uniform token drive:angular:physics:type = \"force\"\n            float drive:angular:physics:stiffness = 10000\n            float drive:angular:physics:damping = 100\n            float drive:angular:physics:targetPosition = 90.01166961505233\n            float physxJoint:maxJointVelocity = 149.54198452914486\n            float physxJoint:jointFriction = 0.2\n            custom float x3drobotics:urdf_damping = 0.003\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_joint6\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='18'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"revolute\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link5\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link6\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0 0 0.7071068 0 0 0.7071068'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='0 0 1'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_joint6\"'/>\n<MetadataSet containerField='value' name='urdf.limit'>\n<MetadataDouble containerField='value' name='lower' value='-0.0175'/>\n<MetadataDouble containerField='value' name='upper' value='3.7525'/>\n<MetadataDouble containerField='value' name='effort' value='12'/>\n<MetadataDouble containerField='value' name='velocity' value='2.61'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.dynamics'>\n<MetadataDouble containerField='value' name='damping' value='0.003'/>\n<MetadataDouble containerField='value' name='friction' value='0.2'/>\n<MetadataString containerField='value' name='extra' value='\"D=1\" \"K=7000\" \"gear_ratio=80.0\" \"motor_inertia=3.211626e-05\" \"mu_coulomb=0\" \"mu_viscous=16\"'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.safety_controller'>\n<MetadataDouble containerField='value' name='soft_lower_limit' value='-0.0175'/>\n<MetadataDouble containerField='value' name='soft_upper_limit' value='3.7525'/>\n<MetadataDouble containerField='value' name='k_position' value='100'/>\n<MetadataDouble containerField='value' name='k_velocity' value='40'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "safety": {
+        "soft_lower": -0.0175,
+        "soft_upper": 3.7525
+      },
+      "type": "revolute",
+      "upper": 3.7525,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "Z",
+        "prim": "/fer/joints/fer_joint6"
+      },
+      "velocity": 2.61,
+      "x3d": {
+        "drive": "RB_DRIVE_6665725F6A6F696E7436",
+        "motion": "RB_MOTION_6665725F6A6F696E7436"
+      }
+    },
+    {
+      "actuated": true,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "child": "fer_link7",
+      "dynamics": {
+        "damping": 0.003,
+        "extra": {
+          "D": "1",
+          "K": "7000",
+          "gear_ratio": "80.0",
+          "motor_inertia": "3.211626e-05",
+          "mu_coulomb": "0",
+          "mu_viscous": "16"
+        },
+        "friction": 0.2
+      },
+      "effort": 12.0,
+      "lower": -2.8973,
+      "mimic": null,
+      "name": "fer_joint7",
+      "origin": [
+        0.08799999952316284,
+        0.0,
+        0.0,
+        0.7071068286895752,
+        0.0,
+        0.0,
+        0.7071068286895752
+      ],
+      "parent": "fer_link6",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_joint7\" type=\"revolute\">\n    <origin rpy=\"1.570796326794897 0 0\" xyz=\"0.088 0 0\" />\n    <parent link=\"fer_link6\" />\n    <child link=\"fer_link7\" />\n    <axis xyz=\"0 0 1\" />\n    <limit effort=\"12.0\" lower=\"-2.8973\" upper=\"2.8973\" velocity=\"2.61\" />\n    <safety_controller k_position=\"100.0\" k_velocity=\"40.0\" soft_lower_limit=\"-2.8973\" soft_upper_limit=\"2.8973\" />\n    <dynamics D=\"1\" K=\"7000\" damping=\"0.003\" friction=\"0.2\" gear_ratio=\"80.0\" motor_inertia=\"3.211626e-05\" mu_coulomb=\"0\" mu_viscous=\"16\" />\n  </joint>",
+        "usd": "        def PhysicsRevoluteJoint \"fer_joint7\" (\n            prepend apiSchemas = [\"PhysicsDriveAPI:angular\"]\n        )\n        {\n            rel physics:body0 = </fer/fer_link6>\n            rel physics:body1 = </fer/fer_link7>\n            point3f physics:localPos0 = (0.088, 0, 0)\n            quatf physics:localRot0 = (0.7071068, 0.7071068, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_joint7\"\n            custom string x3drobotics:urdf_type = \"revolute\"\n            custom double x3drobotics:position = 0.785\n            uniform token physics:axis = \"Z\"\n            float physics:lowerLimit = -166.00306198325342\n            float physics:upperLimit = 166.00306198325342\n            float drive:angular:physics:maxForce = 12\n            uniform token drive:angular:physics:type = \"force\"\n            float drive:angular:physics:stiffness = 10000\n            float drive:angular:physics:damping = 100\n            float drive:angular:physics:targetPosition = 44.97718691776962\n            float physxJoint:maxJointVelocity = 149.54198452914486\n            float physxJoint:jointFriction = 0.2\n            custom float x3drobotics:urdf_damping = 0.003\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_joint7\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='19'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"revolute\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link6\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link7\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0.088 0 0 0.7071068 0 0 0.7071068'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='0 0 1'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_joint7\"'/>\n<MetadataSet containerField='value' name='urdf.limit'>\n<MetadataDouble containerField='value' name='lower' value='-2.8973'/>\n<MetadataDouble containerField='value' name='upper' value='2.8973'/>\n<MetadataDouble containerField='value' name='effort' value='12'/>\n<MetadataDouble containerField='value' name='velocity' value='2.61'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.dynamics'>\n<MetadataDouble containerField='value' name='damping' value='0.003'/>\n<MetadataDouble containerField='value' name='friction' value='0.2'/>\n<MetadataString containerField='value' name='extra' value='\"D=1\" \"K=7000\" \"gear_ratio=80.0\" \"motor_inertia=3.211626e-05\" \"mu_coulomb=0\" \"mu_viscous=16\"'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.safety_controller'>\n<MetadataDouble containerField='value' name='soft_lower_limit' value='-2.8973'/>\n<MetadataDouble containerField='value' name='soft_upper_limit' value='2.8973'/>\n<MetadataDouble containerField='value' name='k_position' value='100'/>\n<MetadataDouble containerField='value' name='k_velocity' value='40'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "safety": {
+        "soft_lower": -2.8973,
+        "soft_upper": 2.8973
+      },
+      "type": "revolute",
+      "upper": 2.8973,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "Z",
+        "prim": "/fer/joints/fer_joint7"
+      },
+      "velocity": 2.61,
+      "x3d": {
+        "drive": "RB_DRIVE_6665725F6A6F696E7437",
+        "motion": "RB_MOTION_6665725F6A6F696E7437"
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_link8",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_joint8",
+      "origin": [
+        0.0,
+        0.0,
+        0.10700000077486038,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "fer_link7",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_joint8\" type=\"fixed\">\n    <origin rpy=\"0 0 0\" xyz=\"0 0 0.107\" />\n    <parent link=\"fer_link7\" />\n    <child link=\"fer_link8\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_joint8\"\n        {\n            rel physics:body0 = </fer/fer_link7>\n            rel physics:body1 = </fer/fer_link8>\n            point3f physics:localPos0 = (0, 0, 0.107)\n            quatf physics:localRot0 = (1, 0, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_joint8\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_joint8\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='20'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link7\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_link8\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0 0.107 0 0 0 1'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_joint8\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_joint8"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_hand",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_hand_joint",
+      "origin": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.3826834559440613,
+        0.9238795042037964
+      ],
+      "parent": "fer_link8",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_hand_joint\" type=\"fixed\">\n    <parent link=\"fer_link8\" />\n    <child link=\"fer_hand\" />\n    <origin rpy=\"0 0 -0.7853981633974483\" xyz=\"0 0 0\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_hand_joint\"\n        {\n            rel physics:body0 = </fer/fer_link8>\n            rel physics:body1 = </fer/fer_hand>\n            point3f physics:localPos0 = (0, 0, 0)\n            quatf physics:localRot0 = (0.9238795, 0, 0, -0.38268346)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_hand_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_hand_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='21'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_link8\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_hand\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0 0 0 0 -0.38268346 0.9238795'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_hand_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_hand_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "child": "fer_hand_tcp",
+      "dynamics": null,
+      "effort": null,
+      "lower": null,
+      "mimic": null,
+      "name": "fer_hand_tcp_joint",
+      "origin": [
+        0.0,
+        0.0,
+        0.10339999943971634,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "fer_hand",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_hand_tcp_joint\" type=\"fixed\">\n    <origin rpy=\"0 0 0\" xyz=\"0 0 0.1034\" />\n    <parent link=\"fer_hand\" />\n    <child link=\"fer_hand_tcp\" />\n  </joint>",
+        "usd": "        def PhysicsFixedJoint \"fer_hand_tcp_joint\"\n        {\n            rel physics:body0 = </fer/fer_hand>\n            rel physics:body1 = </fer/fer_hand_tcp>\n            point3f physics:localPos0 = (0, 0, 0.1034)\n            quatf physics:localRot0 = (1, 0, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_hand_tcp_joint\"\n            custom string x3drobotics:urdf_type = \"fixed\"\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_hand_tcp_joint\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='22'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"fixed\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_hand\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_hand_tcp\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0 0.1034 0 0 0 1'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='1 0 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_hand_tcp_joint\"'/>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "fixed",
+      "upper": null,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "X",
+        "prim": "/fer/joints/fer_hand_tcp_joint"
+      },
+      "velocity": null,
+      "x3d": {
+        "drive": null,
+        "motion": null
+      }
+    },
+    {
+      "actuated": true,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "child": "fer_leftfinger",
+      "dynamics": {
+        "damping": 0.3,
+        "extra": {},
+        "friction": null
+      },
+      "effort": 100.0,
+      "lower": 0.0,
+      "mimic": null,
+      "name": "fer_finger_joint1",
+      "origin": [
+        0.0,
+        0.0,
+        0.058400001376867294,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "fer_hand",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_finger_joint1\" type=\"prismatic\">\n    <parent link=\"fer_hand\" />\n    <child link=\"fer_leftfinger\" />\n    <origin rpy=\"0 0 0\" xyz=\"0 0 0.0584\" />\n    <axis xyz=\"0 1 0\" />\n    <limit effort=\"100\" lower=\"0.0\" upper=\"0.04\" velocity=\"0.2\" />\n    <dynamics damping=\"0.3\" />\n  </joint>",
+        "usd": "        def PhysicsPrismaticJoint \"fer_finger_joint1\" (\n            prepend apiSchemas = [\"PhysicsDriveAPI:linear\"]\n        )\n        {\n            rel physics:body0 = </fer/fer_hand>\n            rel physics:body1 = </fer/fer_leftfinger>\n            point3f physics:localPos0 = (0, 0, 0.0584)\n            quatf physics:localRot0 = (1, 0, 0, 0)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_finger_joint1\"\n            custom string x3drobotics:urdf_type = \"prismatic\"\n            custom double x3drobotics:position = 0.04\n            uniform token physics:axis = \"Y\"\n            float physics:lowerLimit = 0\n            float physics:upperLimit = 0.04\n            float drive:linear:physics:maxForce = 100\n            uniform token drive:linear:physics:type = \"force\"\n            float drive:linear:physics:stiffness = 10000\n            float drive:linear:physics:damping = 100\n            float drive:linear:physics:targetPosition = 0.04\n            float physxJoint:maxJointVelocity = 0.2\n            custom float x3drobotics:urdf_damping = 0.3\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_finger_joint1\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='23'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"prismatic\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_hand\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_leftfinger\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0 0.0584 0 0 0 1'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='0 1 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_finger_joint1\"'/>\n<MetadataSet containerField='value' name='urdf.limit'>\n<MetadataDouble containerField='value' name='lower' value='0'/>\n<MetadataDouble containerField='value' name='upper' value='0.04'/>\n<MetadataDouble containerField='value' name='effort' value='100'/>\n<MetadataDouble containerField='value' name='velocity' value='0.2'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.dynamics'>\n<MetadataDouble containerField='value' name='damping' value='0.3'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "prismatic",
+      "upper": 0.04,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "Y",
+        "prim": "/fer/joints/fer_finger_joint1"
+      },
+      "velocity": 0.2,
+      "x3d": {
+        "drive": "RB_DRIVE_6665725F66696E6765725F6A6F696E7431",
+        "motion": "RB_MOTION_6665725F66696E6765725F6A6F696E7431"
+      }
+    },
+    {
+      "actuated": false,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "child": "fer_rightfinger",
+      "dynamics": {
+        "damping": 0.3,
+        "extra": {},
+        "friction": null
+      },
+      "effort": 100.0,
+      "lower": 0.0,
+      "mimic": {
+        "joint": "fer_finger_joint1",
+        "multiplier": 1.0,
+        "offset": 0.0
+      },
+      "name": "fer_finger_joint2",
+      "origin": [
+        0.0,
+        0.0,
+        0.058400001376867294,
+        0.0,
+        0.0,
+        1.0,
+        -4.371138828673793e-8
+      ],
+      "parent": "fer_hand",
+      "rosetta": {
+        "urdf": "<joint name=\"fer_finger_joint2\" type=\"prismatic\">\n    <parent link=\"fer_hand\" />\n    <child link=\"fer_rightfinger\" />\n    <origin rpy=\"0 0 3.141592653589793\" xyz=\"0 0 0.0584\" />\n    <axis xyz=\"0 1 0\" />\n    <limit effort=\"100\" lower=\"0.0\" upper=\"0.04\" velocity=\"0.2\" />\n    <mimic joint=\"fer_finger_joint1\" />\n    <dynamics damping=\"0.3\" />\n  </joint>",
+        "usd": "        def PhysicsPrismaticJoint \"fer_finger_joint2\" (\n            prepend apiSchemas = [\"PhysicsDriveAPI:linear\", \"PhysxMimicJointAPI:rotY\"]\n        )\n        {\n            rel physics:body0 = </fer/fer_hand>\n            rel physics:body1 = </fer/fer_rightfinger>\n            point3f physics:localPos0 = (0, 0, 0.0584)\n            quatf physics:localRot0 = (-0.00000004371139, 0, 0, 1)\n            point3f physics:localPos1 = (0, 0, 0)\n            quatf physics:localRot1 = (1, 0, 0, 0)\n            custom string x3drobotics:urdf_joint = \"fer_finger_joint2\"\n            custom string x3drobotics:urdf_type = \"prismatic\"\n            custom double x3drobotics:position = 0.04\n            uniform token physics:axis = \"Y\"\n            float physics:lowerLimit = 0\n            float physics:upperLimit = 0.04\n            float drive:linear:physics:maxForce = 100\n            uniform token drive:linear:physics:type = \"force\"\n            float drive:linear:physics:stiffness = 10000\n            float drive:linear:physics:damping = 100\n            float drive:linear:physics:targetPosition = 0.04\n            float physxJoint:maxJointVelocity = 0.2\n            custom float x3drobotics:urdf_damping = 0.3\n            rel physxMimicJoint:rotY:referenceJoint = </fer/joints/fer_finger_joint1>\n            float physxMimicJoint:rotY:gearing = -1\n            float physxMimicJoint:rotY:offset = -0\n        }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.joint'>\n<MetadataString containerField='value' name='urdf.joint_name' value='\"fer_finger_joint2\"'/>\n<MetadataInteger containerField='value' name='urdf.index' value='24'/>\n<MetadataString containerField='value' name='urdf.joint_type' value='\"prismatic\"'/>\n<MetadataString containerField='value' name='urdf.parent_link' value='\"fer_hand\"'/>\n<MetadataString containerField='value' name='urdf.child_link' value='\"fer_rightfinger\"'/>\n<MetadataFloat containerField='value' name='urdf.origin' value='0 0 0.0584 0 0 1 -0.00000004371139'/>\n<MetadataFloat containerField='value' name='urdf.axis' value='0 1 0'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/joints/fer_finger_joint2\"'/>\n<MetadataSet containerField='value' name='urdf.limit'>\n<MetadataDouble containerField='value' name='lower' value='0'/>\n<MetadataDouble containerField='value' name='upper' value='0.04'/>\n<MetadataDouble containerField='value' name='effort' value='100'/>\n<MetadataDouble containerField='value' name='velocity' value='0.2'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.mimic'>\n<MetadataString containerField='value' name='joint' value='\"fer_finger_joint1\"'/>\n<MetadataDouble containerField='value' name='multiplier' value='1'/>\n<MetadataDouble containerField='value' name='offset' value='0'/>\n</MetadataSet>\n<MetadataSet containerField='value' name='urdf.dynamics'>\n<MetadataDouble containerField='value' name='damping' value='0.3'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "safety": null,
+      "type": "prismatic",
+      "upper": 0.04,
+      "usd": {
+        "align": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_token": "Y",
+        "prim": "/fer/joints/fer_finger_joint2"
+      },
+      "velocity": 0.2,
+      "x3d": {
+        "drive": null,
+        "motion": "RB_MOTION_6665725F66696E6765725F6A6F696E7432"
+      }
+    }
+  ],
+  "ledger": {
+    "bake_seconds": 1.203099833,
+    "carried": {
+      "actuated": 8,
+      "collisions": 17,
+      "dynamics": 9,
+      "extensions": 0,
+      "inertials": 11,
+      "joints": 25,
+      "links": 26,
+      "mimic": 1,
+      "safety": 7,
+      "visuals": 27
+    },
+    "effort_peak_ratio": 0.4786298850574712,
+    "hub_bytes": 109639,
+    "ik_worst_orientation_rad": 1.9457921750717333e-6,
+    "ik_worst_position_m": 9.992868280887127e-7,
+    "round_trip_exact": true,
+    "round_trip_fixed_point": true,
+    "samples": 1437,
+    "stream": {
+      "clamped_within_tolerance": 495,
+      "drift_mm_max": 51.5949,
+      "drift_mm_mean": 3.563696659707721,
+      "dropped_in_transit": 15,
+      "faults_injected": 8,
+      "messages": 1422,
+      "strict_default_verdicts": {
+        "accepted": 919,
+        "dropped-stale": 2,
+        "rejected": 501
+      },
+      "tolerance": 0.001,
+      "verdicts": {
+        "accepted": 1414,
+        "dropped-stale": 2,
+        "rejected": 6
+      }
+    },
+    "urdf_bytes": 21778,
+    "usda_bytes": 5845142,
+    "velocity_peak_ratio": 0.44858204880378216,
+    "x3d_actuator_residual_m": 4.7089684438080404e-7
+  },
+  "links": [
+    {
+      "collisions": 0,
+      "home": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertial": null,
+      "name": "base",
+      "rosetta": {
+        "urdf": "<link name=\"base\">\n      </link>",
+        "usd": "    def Xform \"base\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0, 0, 0)\n        quatf xformOp:orient = (1, 0, 0, 0)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"base\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"base\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/base\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 1,
+      "home": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inertial": {
+        "axes": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.7496781758158658,
+            0.0,
+            0.6618025632357403
+          ],
+          [
+            -0.6618025632357403,
+            0.0,
+            0.7496781758158658
+          ]
+        ],
+        "com": [
+          -0.01720000058412552,
+          0.00039999998989515007,
+          0.07450000196695328
+        ],
+        "mass": 2.3966,
+        "origin_rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "principal": [
+          0.0115,
+          0.010765564437074635,
+          0.006734435562925361
+        ]
+      },
+      "name": "fer_link0",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link0\">\n    <visual name=\"fer_link0_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link0_0.glb\" />\n      </geometry>\n      <material name=\"franka_white\">\n        <color rgba=\"1 1 1 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link0_visual_1\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link0_1.glb\" />\n      </geometry>\n      <material name=\"franka_pearl\">\n        <color rgba=\"0.902 0.922 0.929 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link0_visual_2\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link0_2.glb\" />\n      </geometry>\n      <material name=\"franka_graphite\">\n        <color rgba=\"0.251 0.251 0.251 1\" />\n      </material>\n    </visual>\n    <collision name=\"fer_link0_collision\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/collision_link0.stl\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"-0.0172 0.0004 0.0745\" />\n      <mass value=\"2.3966\" />\n      <inertia ixx=\"0.009\" ixy=\"0.0\" ixz=\"0.002\" iyy=\"0.0115\" iyz=\"0.0\" izz=\"0.0085\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_link0\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\", \"PhysicsMassAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0, 0, 0)\n        quatf xformOp:orient = (1, 0, 0, 0)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link0\"\n        float physics:mass = 2.3966\n        point3f physics:centerOfMass = (-0.0172, 0.0004, 0.0745)\n        float3 physics:diagonalInertia = (0.0115, 0.010765564437074635, 0.006734435562925361)\n        quatf physics:principalAxes = (0.2501608603399692, 0.6613770059156626, 0.6613770059156626, 0.2501608603399692)\n\n        def Xform \"visuals\"\n        {\n            def Mesh \"visual_0\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link0_0.glb@\n                color3f[] primvars:displayColor = [(1, 1, 1)]\n            }\n            def Mesh \"visual_1\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link0_1.glb@\n                color3f[] primvars:displayColor = [(0.902, 0.922, 0.929)]\n            }\n            def Mesh \"visual_2\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link0_2.glb@\n                color3f[] primvars:displayColor = [(0.251, 0.251, 0.251)]\n            }\n        }\n\n        def Xform \"collisions\"\n        {\n            def Mesh \"collision_0\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\", \"PhysicsMeshCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/collision_link0.stl@\n                uniform token purpose = \"guide\"\n                uniform token physics:approximation = \"convexHull\"\n            }\n        }\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link0\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link0\"'/>\n<MetadataSet containerField='value' name='urdf.inertial'>\n<MetadataDouble containerField='value' name='mass' value='2.3966'/>\n<MetadataFloat containerField='value' name='origin' value='-0.0172 0.0004 0.0745 0 0 0 1'/>\n<MetadataDouble containerField='value' name='inertia' value='0.009 0 0.002 0.0115 0 0.0085'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "visuals": 3
+    },
+    {
+      "collisions": 0,
+      "home": [
+        0.0,
+        0.0,
+        0.05000000074505806
+      ],
+      "inertial": null,
+      "name": "fer_link0_accelerometer_top",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link0_accelerometer_top\">\n      </link>",
+        "usd": "    def Xform \"fer_link0_accelerometer_top\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0, 0, 0.05)\n        quatf xformOp:orient = (0.0000012675908, 1, 0, 0)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link0_accelerometer_top\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link0_accelerometer_top\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link0_accelerometer_top\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 0,
+      "home": [
+        0.0,
+        0.0,
+        0.05999999865889549
+      ],
+      "inertial": null,
+      "name": "fer_link0_accelerometer_bottom",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link0_accelerometer_bottom\">\n      </link>",
+        "usd": "    def Xform \"fer_link0_accelerometer_bottom\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0, 0, 0.06)\n        quatf xformOp:orient = (1, 0, 0, 0)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link0_accelerometer_bottom\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link0_accelerometer_bottom\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link0_accelerometer_bottom\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 1,
+      "home": [
+        0.0,
+        0.0,
+        0.3330000042915344
+      ],
+      "inertial": {
+        "axes": [
+          [
+            0.999750135891305,
+            0.020755585139739494,
+            -0.008298883709525664
+          ],
+          [
+            -0.02214340199000431,
+            0.9703304468885771,
+            -0.24076647106547727
+          ],
+          [
+            0.0030554105495462303,
+            0.24089007768382917,
+            0.9705475954016128
+          ]
+        ],
+        "com": [
+          0.00033000000985339284,
+          -0.022040000185370445,
+          -0.04761999845504761
+        ],
+        "mass": 2.7907,
+        "origin_rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "principal": [
+          0.015648242041756865,
+          0.015015265389714916,
+          0.004387594288528227
+        ]
+      },
+      "name": "fer_link1",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link1\">\n    <visual name=\"fer_link1_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link1_0.glb\" />\n      </geometry>\n      <material name=\"franka_white\">\n        <color rgba=\"1 1 1 1\" />\n      </material>\n    </visual>\n    <collision name=\"fer_link1_collision\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/collision_link1.stl\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"0.00033 -0.02204 -0.04762\" />\n      <mass value=\"2.7907\" />\n      <inertia ixx=\"0.01564782655\" ixy=\"5.31236e-06\" ixz=\"-3.676721e-05\" iyy=\"0.01439883526\" iyz=\"-0.00248480843\" izz=\"0.00500443991\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_link1\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\", \"PhysicsMassAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0, 0, 0.333)\n        quatf xformOp:orient = (1, 0, 0, 0)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link1\"\n        float physics:mass = 2.7907\n        point3f physics:centerOfMass = (0.00033, -0.02204, -0.04762)\n        float3 physics:diagonalInertia = (0.015648242041756865, 0.015015265389714916, 0.004387594288528227)\n        quatf physics:principalAxes = (0.9925507768096169, -0.12131786101097729, 0.0028598774300414923, 0.010805237407509568)\n\n        def Xform \"visuals\"\n        {\n            def Mesh \"visual_0\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link1_0.glb@\n                color3f[] primvars:displayColor = [(1, 1, 1)]\n            }\n        }\n\n        def Xform \"collisions\"\n        {\n            def Mesh \"collision_0\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\", \"PhysicsMeshCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/collision_link1.stl@\n                uniform token purpose = \"guide\"\n                uniform token physics:approximation = \"convexHull\"\n            }\n        }\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link1\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link1\"'/>\n<MetadataSet containerField='value' name='urdf.inertial'>\n<MetadataDouble containerField='value' name='mass' value='2.7907'/>\n<MetadataFloat containerField='value' name='origin' value='0.00033 -0.02204 -0.04762 0 0 0 1'/>\n<MetadataDouble containerField='value' name='inertia' value='0.01564782655 0.00000531236 -0.00003676721 0.01439883526 -0.00248480843 0.00500443991'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "visuals": 1
+    },
+    {
+      "collisions": 0,
+      "home": [
+        0.0,
+        -0.10000000149011612,
+        0.3330000042915344
+      ],
+      "inertial": null,
+      "name": "fer_link1_accelerometer_top",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link1_accelerometer_top\">\n      </link>",
+        "usd": "    def Xform \"fer_link1_accelerometer_top\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0, -0.1, 0.333)\n        quatf xformOp:orient = (0.7071055, 0.7071081, 0, 0)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link1_accelerometer_top\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link1_accelerometer_top\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link1_accelerometer_top\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 0,
+      "home": [
+        0.0,
+        -0.09000000357627869,
+        0.3330000042915344
+      ],
+      "inertial": null,
+      "name": "fer_link1_accelerometer_bottom",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link1_accelerometer_bottom\">\n      </link>",
+        "usd": "    def Xform \"fer_link1_accelerometer_bottom\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0, -0.09, 0.333)\n        quatf xformOp:orient = (0.7071055, -0.7071081, 0, 0)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link1_accelerometer_bottom\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link1_accelerometer_bottom\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link1_accelerometer_bottom\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 1,
+      "home": [
+        0.0,
+        0.0,
+        0.3330000042915344
+      ],
+      "inertial": {
+        "axes": [
+          [
+            0.9885575603930016,
+            0.04521582967657157,
+            0.1439078821208081
+          ],
+          [
+            -0.15082978917321033,
+            0.28314185680550696,
+            0.9471436341034525
+          ],
+          [
+            -0.002079540286237084,
+            0.9580115957917155,
+            -0.28672191726620566
+          ]
+        ],
+        "com": [
+          0.0003800000122282654,
+          -0.09211000055074692,
+          0.01907999999821186
+        ],
+        "mass": 2.542,
+        "origin_rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "principal": [
+          0.016626905734805176,
+          0.016513851293817355,
+          0.0035597781213774684
+        ]
+      },
+      "name": "fer_link2",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link2\">\n    <visual name=\"fer_link2_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link2_0.glb\" />\n      </geometry>\n      <material name=\"franka_white\">\n        <color rgba=\"1 1 1 1\" />\n      </material>\n    </visual>\n    <collision name=\"fer_link2_collision\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/collision_link2.stl\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"0.00038 -0.09211 0.01908\" />\n      <mass value=\"2.542\" />\n      <inertia ixx=\"0.01662427728\" ixy=\"3.086077e-05\" ixz=\"8.3594e-06\" iyy=\"0.00462501261\" iyz=\"0.0035589983\" izz=\"0.01545124526\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_link2\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\", \"PhysicsMassAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0, 0, 0.333)\n        quatf xformOp:orient = (0.6533354, -0.6533354, -0.27046803, -0.27046803)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link2\"\n        float physics:mass = 2.542\n        point3f physics:centerOfMass = (0.00038, -0.09211, 0.01908)\n        float3 physics:diagonalInertia = (0.016626905734805176, 0.016513851293817355, 0.0035597781213774684)\n        quatf physics:principalAxes = (0.7997532954706587, 0.5955446637997206, -0.04433502888884765, 0.06128315443026969)\n\n        def Xform \"visuals\"\n        {\n            def Mesh \"visual_0\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link2_0.glb@\n                color3f[] primvars:displayColor = [(1, 1, 1)]\n            }\n        }\n\n        def Xform \"collisions\"\n        {\n            def Mesh \"collision_0\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\", \"PhysicsMeshCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/collision_link2.stl@\n                uniform token purpose = \"guide\"\n                uniform token physics:approximation = \"convexHull\"\n            }\n        }\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link2\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link2\"'/>\n<MetadataSet containerField='value' name='urdf.inertial'>\n<MetadataDouble containerField='value' name='mass' value='2.542'/>\n<MetadataFloat containerField='value' name='origin' value='0.00038 -0.09211 0.01908 0 0 0 1'/>\n<MetadataDouble containerField='value' name='inertia' value='0.01662427728 0.00003086077 0.0000083594 0.00462501261 0.0035589983 0.01545124526'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "visuals": 1
+    },
+    {
+      "collisions": 0,
+      "home": [
+        -0.09188729524612427,
+        -1.862645149230957e-9,
+        0.42496049404144287
+      ],
+      "inertial": null,
+      "name": "fer_link2_accelerometer_top",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link2_accelerometer_top\">\n      </link>",
+        "usd": "    def Xform \"fer_link2_accelerometer_top\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (-0.091887295, -0.0000000018626451, 0.4249605)\n        quatf xformOp:orient = (-0.00000166893, -0.9239558, 0.0000007003546, -0.38249958)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link2_accelerometer_top\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link2_accelerometer_top\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link2_accelerometer_top\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 0,
+      "home": [
+        -0.09895554929971695,
+        -1.862645149230957e-9,
+        0.43203437328338623
+      ],
+      "inertial": null,
+      "name": "fer_link2_accelerometer_bottom",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link2_accelerometer_bottom\">\n      </link>",
+        "usd": "    def Xform \"fer_link2_accelerometer_bottom\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (-0.09895555, -0.0000000018626451, 0.43203437)\n        quatf xformOp:orient = (0.9239558, 0.00000166893, -0.38249958, 0.0000007003546)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link2_accelerometer_bottom\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link2_accelerometer_bottom\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link2_accelerometer_bottom\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 1,
+      "home": [
+        -0.22335681319236755,
+        -3.725290298461914e-9,
+        0.5565347671508789
+      ],
+      "inertial": {
+        "axes": [
+          [
+            0.5512902789096784,
+            0.6101088576391126,
+            0.5690748722356189
+          ],
+          [
+            0.4137411588848103,
+            -0.7922293135621824,
+            0.4485431620005457
+          ],
+          [
+            0.7244979515666993,
+            -0.011827787751319468,
+            -0.6891754650396128
+          ]
+        ],
+        "com": [
+          0.05152000114321709,
+          0.01696000061929226,
+          -0.02971000038087368
+        ],
+        "mass": 2.2513,
+        "origin_rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "principal": [
+          0.010413968974661136,
+          0.007625451826776214,
+          0.00351889455856266
+        ]
+      },
+      "name": "fer_link3",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link3\">\n    <visual name=\"fer_link3_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link3_0.glb\" />\n      </geometry>\n      <material name=\"franka_white\">\n        <color rgba=\"1 1 1 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link3_visual_1\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link3_1.glb\" />\n      </geometry>\n      <material name=\"franka_graphite\">\n        <color rgba=\"0.251 0.251 0.251 1\" />\n      </material>\n    </visual>\n    <collision name=\"fer_link3_collision\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/collision_link3.stl\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"0.05152 0.01696 -0.02971\" />\n      <mass value=\"2.2513\" />\n      <inertia ixx=\"0.00631741992\" ixy=\"0.00097309955\" ixz=\"0.00292525834\" iyy=\"0.00866285493\" iyz=\"0.00093469224\" izz=\"0.00657804051\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_link3\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\", \"PhysicsMassAPI\"]\n    )\n    {\n        double3 xformOp:translate = (-0.22335681, -0.0000000037252903, 0.55653477)\n        quatf xformOp:orient = (0.92395574, 0, -0.38249952, 0)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link3\"\n        float physics:mass = 2.2513\n        point3f physics:centerOfMass = (0.05152, 0.01696, -0.02971)\n        float3 physics:diagonalInertia = (0.010413968974661136, 0.007625451826776214, 0.00351889455856266)\n        quatf physics:principalAxes = (0.13217932923483475, 0.8707317407662755, 0.2939625284656839, 0.3714039477485704)\n\n        def Xform \"visuals\"\n        {\n            def Mesh \"visual_0\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link3_0.glb@\n                color3f[] primvars:displayColor = [(1, 1, 1)]\n            }\n            def Mesh \"visual_1\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link3_1.glb@\n                color3f[] primvars:displayColor = [(0.251, 0.251, 0.251)]\n            }\n        }\n\n        def Xform \"collisions\"\n        {\n            def Mesh \"collision_0\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\", \"PhysicsMeshCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/collision_link3.stl@\n                uniform token purpose = \"guide\"\n                uniform token physics:approximation = \"convexHull\"\n            }\n        }\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link3\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link3\"'/>\n<MetadataSet containerField='value' name='urdf.inertial'>\n<MetadataDouble containerField='value' name='mass' value='2.2513'/>\n<MetadataFloat containerField='value' name='origin' value='0.05152 0.01696 -0.02971 0 0 0 1'/>\n<MetadataDouble containerField='value' name='inertia' value='0.00631741992 0.00097309955 0.00292525834 0.00866285493 0.00093469224 0.00657804051'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "visuals": 2
+    },
+    {
+      "collisions": 0,
+      "home": [
+        -0.16499727964401245,
+        0.05000000074505806,
+        0.6148478388786316
+      ],
+      "inertial": null,
+      "name": "fer_link3_accelerometer_top",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link3_accelerometer_top\">\n      </link>",
+        "usd": "    def Xform \"fer_link3_accelerometer_top\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (-0.16499728, 0.05, 0.61484784)\n        quatf xformOp:orient = (0.65333414, -0.6533365, -0.2704675, -0.27046847)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link3_accelerometer_top\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link3_accelerometer_top\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link3_accelerometer_top\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 0,
+      "home": [
+        -0.16499727964401245,
+        0.03999999910593033,
+        0.6148478388786316
+      ],
+      "inertial": null,
+      "name": "fer_link3_accelerometer_bottom",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link3_accelerometer_bottom\">\n      </link>",
+        "usd": "    def Xform \"fer_link3_accelerometer_bottom\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (-0.16499728, 0.04, 0.61484784)\n        quatf xformOp:orient = (0.65333414, 0.6533365, -0.2704675, 0.27046847)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link3_accelerometer_bottom\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link3_accelerometer_bottom\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link3_accelerometer_bottom\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 1,
+      "home": [
+        -0.16499727964401245,
+        -3.725290298461914e-9,
+        0.6148478388786316
+      ],
+      "inertial": {
+        "axes": [
+          [
+            0.5603084594794548,
+            -0.49744415110488716,
+            0.662271656321859
+          ],
+          [
+            -0.5561837286029122,
+            0.36653359769405064,
+            0.7458637823348296
+          ],
+          [
+            0.6137703888858784,
+            0.7862585060226656,
+            0.07129846726181086
+          ]
+        ],
+        "com": [
+          -0.05113000050187111,
+          0.05824999883770943,
+          0.016979999840259552
+        ],
+        "mass": 2.2037,
+        "origin_rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "principal": [
+          0.012736612493825166,
+          0.007955535978352897,
+          0.003679937717821945
+        ]
+      },
+      "name": "fer_link4",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link4\">\n    <visual name=\"fer_link4_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link4_0.glb\" />\n      </geometry>\n      <material name=\"franka_white\">\n        <color rgba=\"1 1 1 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link4_visual_1\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link4_1.glb\" />\n      </geometry>\n      <material name=\"franka_graphite\">\n        <color rgba=\"0.251 0.251 0.251 1\" />\n      </material>\n    </visual>\n    <collision name=\"fer_link4_collision\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/collision_link4.stl\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"-0.05113 0.05825 0.01698\" />\n      <mass value=\"2.2037\" />\n      <inertia ixx=\"0.00784585566\" ixy=\"-0.00339591957\" ixz=\"0.00158704074\" iyy=\"0.00649543136\" iyz=\"-0.00181477884\" izz=\"0.01003079917\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_link4\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\", \"PhysicsMassAPI\"]\n    )\n    {\n        double3 xformOp:translate = (-0.16499728, -0.0000000037252903, 0.61484784)\n        quatf xformOp:orient = (0.49994916, 0.49994916, 0.5000509, -0.5000509)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link4\"\n        float physics:mass = 2.2037\n        point3f physics:centerOfMass = (-0.05113, 0.05825, 0.01698)\n        float3 physics:diagonalInertia = (0.012736612493825166, 0.007955535978352897, 0.003679937717821945)\n        quatf physics:principalAxes = (0.6810916953523392, 0.5623773930927557, -0.4683811496731073, 0.021560818425351003)\n\n        def Xform \"visuals\"\n        {\n            def Mesh \"visual_0\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link4_0.glb@\n                color3f[] primvars:displayColor = [(1, 1, 1)]\n            }\n            def Mesh \"visual_1\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link4_1.glb@\n                color3f[] primvars:displayColor = [(0.251, 0.251, 0.251)]\n            }\n        }\n\n        def Xform \"collisions\"\n        {\n            def Mesh \"collision_0\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\", \"PhysicsMeshCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/collision_link4.stl@\n                uniform token purpose = \"guide\"\n                uniform token physics:approximation = \"convexHull\"\n            }\n        }\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link4\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link4\"'/>\n<MetadataSet containerField='value' name='urdf.inertial'>\n<MetadataDouble containerField='value' name='mass' value='2.2037'/>\n<MetadataFloat containerField='value' name='origin' value='-0.05113 0.05825 0.01698 0 0 0 1'/>\n<MetadataDouble containerField='value' name='inertia' value='0.00784585566 -0.00339591957 0.00158704074 0.00649543136 -0.00181477884 0.01003079917'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "visuals": 2
+    },
+    {
+      "collisions": 0,
+      "home": [
+        -0.11498048901557922,
+        -3.725290298461914e-9,
+        0.6973376870155334
+      ],
+      "inertial": null,
+      "name": "fer_link4_accelerometer_top",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link4_accelerometer_top\">\n      </link>",
+        "usd": "    def Xform \"fer_link4_accelerometer_top\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (-0.11498049, -0.0000000037252903, 0.6973377)\n        quatf xformOp:orient = (-0.0000012814997, 0.7070349, -0.0000012814997, -0.7071788)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link4_accelerometer_top\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link4_accelerometer_top\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link4_accelerometer_top\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 0,
+      "home": [
+        -0.1049804836511612,
+        -3.725290298461914e-9,
+        0.6973356604576111
+      ],
+      "inertial": null,
+      "name": "fer_link4_accelerometer_bottom",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link4_accelerometer_bottom\">\n      </link>",
+        "usd": "    def Xform \"fer_link4_accelerometer_bottom\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (-0.10498048, -0.0000000037252903, 0.69733566)\n        quatf xformOp:orient = (0.7070349, -0.0000012814997, 0.7071788, 0.0000012814997)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link4_accelerometer_bottom\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link4_accelerometer_bottom\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link4_accelerometer_bottom\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 1,
+      "home": [
+        0.2190195620059967,
+        1.1175870895385742e-8,
+        0.6972696781158447
+      ],
+      "inertial": {
+        "axes": [
+          [
+            0.9999327377385219,
+            -0.011095373093206339,
+            -0.003378267998091281
+          ],
+          [
+            0.011560965909506457,
+            0.9768426808960117,
+            0.21364625165710732
+          ],
+          [
+            0.000929551495940032,
+            -0.21367093736822365,
+            0.9769052494782702
+          ]
+        ],
+        "com": [
+          -0.00004999999873689376,
+          0.037300001829862595,
+          -0.09279999881982803
+        ],
+        "mass": 2.2855,
+        "origin_rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "principal": [
+          0.022970322854082466,
+          0.021786729165236007,
+          0.003469770490681551
+        ]
+      },
+      "name": "fer_link5",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link5\">\n    <visual name=\"fer_link5_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link5_0.glb\" />\n      </geometry>\n      <material name=\"franka_white\">\n        <color rgba=\"1 1 1 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link5_visual_1\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link5_1.glb\" />\n      </geometry>\n      <material name=\"franka_graphite\">\n        <color rgba=\"0.251 0.251 0.251 1\" />\n      </material>\n    </visual>\n    <collision name=\"fer_link5_collision\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/collision_link5.stl\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"-0.00005 0.03730 -0.09280\" />\n      <mass value=\"2.2855\" />\n      <inertia ixx=\"0.02297014781\" ixy=\"-9.49345e-06\" ixz=\"-2.063156e-05\" iyy=\"0.02095060919\" iyz=\"0.00382345782\" izz=\"0.00430606551\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_link5\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\", \"PhysicsMassAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0.21901956, 0.000000011175871, 0.6972697)\n        quatf xformOp:orient = (0.7070349, 0, 0.7071788, 0)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link5\"\n        float physics:mass = 2.2855\n        point3f physics:centerOfMass = (-0.00005, 0.0373, -0.0928)\n        float3 physics:diagonalInertia = (0.022970322854082466, 0.021786729165236007, 0.003469770490681551)\n        quatf physics:principalAxes = (0.9941932241914553, 0.10745325421344885, 0.001083245034569292, -0.005697166921736582)\n\n        def Xform \"visuals\"\n        {\n            def Mesh \"visual_0\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link5_0.glb@\n                color3f[] primvars:displayColor = [(1, 1, 1)]\n            }\n            def Mesh \"visual_1\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link5_1.glb@\n                color3f[] primvars:displayColor = [(0.251, 0.251, 0.251)]\n            }\n        }\n\n        def Xform \"collisions\"\n        {\n            def Mesh \"collision_0\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\", \"PhysicsMeshCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/collision_link5.stl@\n                uniform token purpose = \"guide\"\n                uniform token physics:approximation = \"convexHull\"\n            }\n        }\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link5\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link5\"'/>\n<MetadataSet containerField='value' name='urdf.inertial'>\n<MetadataDouble containerField='value' name='mass' value='2.2855'/>\n<MetadataFloat containerField='value' name='origin' value='-0.00005 0.0373 -0.0928 0 0 0 1'/>\n<MetadataDouble containerField='value' name='inertia' value='0.02297014781 -0.00000949345 -0.00002063156 0.02095060919 0.00382345782 0.00430606551'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "visuals": 2
+    },
+    {
+      "collisions": 0,
+      "home": [
+        0.2190195620059967,
+        0.11000002920627594,
+        0.6972696781158447
+      ],
+      "inertial": null,
+      "name": "fer_link5_accelerometer_top",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link5_accelerometer_top\">\n      </link>",
+        "usd": "    def Xform \"fer_link5_accelerometer_top\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0.21901956, 0.11000003, 0.6972697)\n        quatf xformOp:orient = (0.49994826, -0.49995008, 0.50005, 0.5000518)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link5_accelerometer_top\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link5_accelerometer_top\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link5_accelerometer_top\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 0,
+      "home": [
+        0.2190195620059967,
+        0.10000002384185791,
+        0.6972696781158447
+      ],
+      "inertial": null,
+      "name": "fer_link5_accelerometer_bottom",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link5_accelerometer_bottom\">\n      </link>",
+        "usd": "    def Xform \"fer_link5_accelerometer_bottom\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0.21901956, 0.100000024, 0.6972697)\n        quatf xformOp:orient = (0.49994826, 0.49995008, 0.50005, -0.5000518)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link5_accelerometer_bottom\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link5_accelerometer_bottom\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link5_accelerometer_bottom\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 1,
+      "home": [
+        0.2190195620059967,
+        1.1175870895385742e-8,
+        0.6972696781158447
+      ],
+      "inertial": {
+        "axes": [
+          [
+            -0.08860213180751692,
+            0.2990009832211658,
+            0.9501305564352406
+          ],
+          [
+            -0.08734358099164623,
+            0.9478754533151733,
+            -0.3064363292139338
+          ],
+          [
+            0.9922301956193026,
+            0.11013871724026397,
+            0.057867969257181094
+          ]
+        ],
+        "com": [
+          0.06571999937295914,
+          -0.003710000077262521,
+          0.0015300000086426735
+        ],
+        "mass": 1.353,
+        "origin_rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "principal": [
+          0.0028821378457921914,
+          0.002793650263997902,
+          0.0008488464802099055
+        ]
+      },
+      "name": "fer_link6",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link6\">\n    <visual name=\"fer_link6_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link6_0.glb\" />\n      </geometry>\n      <material name=\"franka_white\">\n        <color rgba=\"1 1 1 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link6_visual_1\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link6_1.glb\" />\n      </geometry>\n      <material name=\"franka_graphite\">\n        <color rgba=\"0.251 0.251 0.251 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link6_visual_2\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link6_2.glb\" />\n      </geometry>\n      <material name=\"franka_pearl\">\n        <color rgba=\"0.902 0.922 0.929 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link6_visual_3\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link6_3.glb\" />\n      </geometry>\n      <material name=\"franka_rgb_0989c6\">\n        <color rgba=\"0.039 0.541 0.78 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link6_visual_4\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link6_4.glb\" />\n      </geometry>\n      <material name=\"franka_led_red\">\n        <color rgba=\"1 0 0 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link6_visual_5\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link6_5.glb\" />\n      </geometry>\n      <material name=\"franka_led_green\">\n        <color rgba=\"0 1 0 1\" />\n      </material>\n    </visual>\n    <collision name=\"fer_link6_collision\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/collision_link6.stl\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"0.06572 -0.00371 0.00153\" />\n      <mass value=\"1.353\" />\n      <inertia ixx=\"0.00087964522\" ixy=\"-0.00021487814\" ixz=\"-0.00011911662\" iyy=\"0.00277796968\" iyz=\"1.274322e-05\" izz=\"0.00286701969\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_link6\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\", \"PhysicsMassAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0.21901956, 0.000000011175871, 0.6972697)\n        quatf xformOp:orient = (0.7071068, 0.7071068, -0.000000029802322, 0.000000029802322)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link6\"\n        float physics:mass = 1.353\n        point3f physics:centerOfMass = (0.06572, -0.00371, 0.00153)\n        float3 physics:diagonalInertia = (0.0028821378457921914, 0.002793650263997902, 0.0008488464802099055)\n        quatf physics:principalAxes = (-0.6710822140860381, 0.07312725916935976, 0.7235926952332837, -0.14392594383498283)\n\n        def Xform \"visuals\"\n        {\n            def Mesh \"visual_0\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link6_0.glb@\n                color3f[] primvars:displayColor = [(1, 1, 1)]\n            }\n            def Mesh \"visual_1\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link6_1.glb@\n                color3f[] primvars:displayColor = [(0.251, 0.251, 0.251)]\n            }\n            def Mesh \"visual_2\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link6_2.glb@\n                color3f[] primvars:displayColor = [(0.902, 0.922, 0.929)]\n            }\n            def Mesh \"visual_3\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link6_3.glb@\n                color3f[] primvars:displayColor = [(0.039, 0.541, 0.78)]\n            }\n            def Mesh \"visual_4\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link6_4.glb@\n                color3f[] primvars:displayColor = [(1, 0, 0)]\n            }\n            def Mesh \"visual_5\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link6_5.glb@\n                color3f[] primvars:displayColor = [(0, 1, 0)]\n            }\n        }\n\n        def Xform \"collisions\"\n        {\n            def Mesh \"collision_0\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\", \"PhysicsMeshCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/collision_link6.stl@\n                uniform token purpose = \"guide\"\n                uniform token physics:approximation = \"convexHull\"\n            }\n        }\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link6\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link6\"'/>\n<MetadataSet containerField='value' name='urdf.inertial'>\n<MetadataDouble containerField='value' name='mass' value='1.353'/>\n<MetadataFloat containerField='value' name='origin' value='0.06572 -0.00371 0.00153 0 0 0 1'/>\n<MetadataDouble containerField='value' name='inertia' value='0.00087964522 -0.00021487814 -0.00011911662 0.00277796968 0.00001274322 0.00286701969'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "visuals": 6
+    },
+    {
+      "collisions": 1,
+      "home": [
+        0.30701959133148193,
+        1.1175870895385742e-8,
+        0.6972696781158447
+      ],
+      "inertial": {
+        "axes": [
+          [
+            0.9302102266430143,
+            0.3630127624323912,
+            0.05413564962163524
+          ],
+          [
+            -0.35276423920802263,
+            0.9250015097098448,
+            -0.14117223016759756
+          ],
+          [
+            -0.10132287888101671,
+            0.11222273096709245,
+            0.9885037849545901
+          ]
+        ],
+        "com": [
+          0.0008900000248104334,
+          -0.0004400000034365803,
+          0.054910000413656235
+        ],
+        "mass": 0.35973,
+        "origin_rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "principal": [
+          0.0001961420534136684,
+          0.00019167360647346813,
+          0.0001790611401128632
+        ]
+      },
+      "name": "fer_link7",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link7\">\n    <visual name=\"fer_link7_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link7_0.glb\" />\n      </geometry>\n      <material name=\"franka_white\">\n        <color rgba=\"1 1 1 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link7_visual_1\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link7_1.glb\" />\n      </geometry>\n      <material name=\"franka_graphite\">\n        <color rgba=\"0.251 0.251 0.251 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_link7_visual_2\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/link7_2.glb\" />\n      </geometry>\n      <material name=\"franka_pearl\">\n        <color rgba=\"0.898 0.918 0.929 1\" />\n      </material>\n    </visual>\n    <collision name=\"fer_link7_collision\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/collision_link7.stl\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"0.00089 -0.00044 0.05491\" />\n      <mass value=\"0.35973\" />\n      <inertia ixx=\"0.00019541063\" ixy=\"1.65231e-06\" ixz=\"1.48826e-06\" iyy=\"0.00019210361\" iyz=\"-1.31132e-06\" izz=\"0.00017936256\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_link7\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\", \"PhysicsMassAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0.3070196, 0.000000011175871, 0.6972697)\n        quatf xformOp:orient = (-0.000000016121149, 0.9239557, -0.38249952, 0.00000003894182)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link7\"\n        float physics:mass = 0.35973\n        point3f physics:centerOfMass = (0.00089, -0.00044, 0.05491)\n        float3 physics:diagonalInertia = (0.0001961420534136684, 0.00019167360647346813, 0.0001790611401128632)\n        quatf physics:principalAxes = (0.9802697997627299, -0.06462378041127637, -0.03964687286609259, 0.18254591792322503)\n\n        def Xform \"visuals\"\n        {\n            def Mesh \"visual_0\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link7_0.glb@\n                color3f[] primvars:displayColor = [(1, 1, 1)]\n            }\n            def Mesh \"visual_1\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link7_1.glb@\n                color3f[] primvars:displayColor = [(0.251, 0.251, 0.251)]\n            }\n            def Mesh \"visual_2\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/link7_2.glb@\n                color3f[] primvars:displayColor = [(0.898, 0.918, 0.929)]\n            }\n        }\n\n        def Xform \"collisions\"\n        {\n            def Mesh \"collision_0\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\", \"PhysicsMeshCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/collision_link7.stl@\n                uniform token purpose = \"guide\"\n                uniform token physics:approximation = \"convexHull\"\n            }\n        }\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link7\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link7\"'/>\n<MetadataSet containerField='value' name='urdf.inertial'>\n<MetadataDouble containerField='value' name='mass' value='0.35973'/>\n<MetadataFloat containerField='value' name='origin' value='0.00089 -0.00044 0.05491 0 0 0 1'/>\n<MetadataDouble containerField='value' name='inertia' value='0.00019541063 0.00000165231 0.00000148826 0.00019210361 -0.00000131132 0.00017936256'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "visuals": 3
+    },
+    {
+      "collisions": 0,
+      "home": [
+        0.30701959133148193,
+        1.1175870895385742e-8,
+        0.5902696847915649
+      ],
+      "inertial": null,
+      "name": "fer_link8",
+      "rosetta": {
+        "urdf": "<link name=\"fer_link8\" />\n  <joint name=\"fer_joint8\" type=\"fixed\">\n    <origin rpy=\"0 0 0\" xyz=\"0 0 0.107\" />\n    <parent link=\"fer_link7\" />\n    <child link=\"fer_link8\" />\n  </joint>\n  <joint name=\"fer_hand_joint\" type=\"fixed\">\n    <parent link=\"fer_link8\" />\n    <child link=\"fer_hand\" />\n    <origin rpy=\"0 0 -0.7853981633974483\" xyz=\"0 0 0\" />\n  </joint>\n  <link name=\"fer_hand\">\n    <visual name=\"fer_hand_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_hand_0.glb\" />\n      </geometry>\n      <material name=\"franka_white\">\n        <color rgba=\"1 1 1 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_hand_visual_1\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_hand_1.glb\" />\n      </geometry>\n      <material name=\"franka_graphite\">\n        <color rgba=\"0.251 0.251 0.251 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_hand_visual_2\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_hand_2.glb\" />\n      </geometry>\n      <material name=\"franka_pearl\">\n        <color rgba=\"0.902 0.922 0.929 1\" />\n      </material>\n    </visual>\n    <collision name=\"fer_hand_collision\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/collision_hand_hand.stl\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"-0.0000376 0.0119128 0.0207260\" />\n      <mass value=\"0.6544\" />\n      <inertia ixx=\"0.00186\" ixy=\"0.0\" ixz=\"0.0\" iyy=\"0.0003\" iyz=\"-2e-05\" izz=\"0.00174\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_link8\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0.3070196, 0.000000011175871, 0.5902697)\n        quatf xformOp:orient = (-0.000000016121149, 0.9239557, -0.38249952, 0.00000003894182)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_link8\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_link8\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_link8\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 1,
+      "home": [
+        0.30701959133148193,
+        1.1175870895385742e-8,
+        0.5902696847915649
+      ],
+      "inertial": {
+        "axes": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.013884872114673503,
+            0.9999036005167495
+          ],
+          [
+            0.0,
+            0.9999036005167495,
+            0.013884872114673503
+          ]
+        ],
+        "com": [
+          -0.000037599998904624954,
+          0.011912800371646881,
+          0.020726000890135765
+        ],
+        "mass": 0.6544,
+        "origin_rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "principal": [
+          0.00186,
+          0.001740277724214764,
+          0.00029972227578523573
+        ]
+      },
+      "name": "fer_hand",
+      "rosetta": {
+        "urdf": "<link name=\"fer_hand\">\n    <visual name=\"fer_hand_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_hand_0.glb\" />\n      </geometry>\n      <material name=\"franka_white\">\n        <color rgba=\"1 1 1 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_hand_visual_1\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_hand_1.glb\" />\n      </geometry>\n      <material name=\"franka_graphite\">\n        <color rgba=\"0.251 0.251 0.251 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_hand_visual_2\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_hand_2.glb\" />\n      </geometry>\n      <material name=\"franka_pearl\">\n        <color rgba=\"0.902 0.922 0.929 1\" />\n      </material>\n    </visual>\n    <collision name=\"fer_hand_collision\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/collision_hand_hand.stl\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"-0.0000376 0.0119128 0.0207260\" />\n      <mass value=\"0.6544\" />\n      <inertia ixx=\"0.00186\" ixy=\"0.0\" ixz=\"0.0\" iyy=\"0.0003\" iyz=\"-2e-05\" izz=\"0.00174\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_hand\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\", \"PhysicsMassAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0.3070196, 0.000000011175871, 0.5902697)\n        quatf xformOp:orient = (0.000000000008391511, 1, 0.00019910934, 0.00000004214685)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_hand\"\n        float physics:mass = 0.6544\n        point3f physics:centerOfMass = (-0.0000376, 0.0119128, 0.020726)\n        float3 physics:diagonalInertia = (0.00186, 0.001740277724214764, 0.00029972227578523573)\n        quatf physics:principalAxes = (0.7021805778734295, 0.7119989017248108, 0, 0)\n\n        def Xform \"visuals\"\n        {\n            def Mesh \"visual_0\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/hand_hand_0.glb@\n                color3f[] primvars:displayColor = [(1, 1, 1)]\n            }\n            def Mesh \"visual_1\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/hand_hand_1.glb@\n                color3f[] primvars:displayColor = [(0.251, 0.251, 0.251)]\n            }\n            def Mesh \"visual_2\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/hand_hand_2.glb@\n                color3f[] primvars:displayColor = [(0.902, 0.922, 0.929)]\n            }\n        }\n\n        def Xform \"collisions\"\n        {\n            def Mesh \"collision_0\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\", \"PhysicsMeshCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/collision_hand_hand.stl@\n                uniform token purpose = \"guide\"\n                uniform token physics:approximation = \"convexHull\"\n            }\n        }\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_hand\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_hand\"'/>\n<MetadataSet containerField='value' name='urdf.inertial'>\n<MetadataDouble containerField='value' name='mass' value='0.6544'/>\n<MetadataFloat containerField='value' name='origin' value='-0.0000376 0.0119128 0.020726 0 0 0 1'/>\n<MetadataDouble containerField='value' name='inertia' value='0.00186 0 0 0.0003 -0.00002 0.00174'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "visuals": 3
+    },
+    {
+      "collisions": 0,
+      "home": [
+        0.30701959133148193,
+        1.1175870895385742e-8,
+        0.4868696928024292
+      ],
+      "inertial": null,
+      "name": "fer_hand_tcp",
+      "rosetta": {
+        "urdf": "<link name=\"fer_hand_tcp\" />\n  <joint name=\"fer_hand_tcp_joint\" type=\"fixed\">\n    <origin rpy=\"0 0 0\" xyz=\"0 0 0.1034\" />\n    <parent link=\"fer_hand\" />\n    <child link=\"fer_hand_tcp\" />\n  </joint>\n  <link name=\"fer_leftfinger\">\n    <visual name=\"fer_leftfinger_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_finger_0.glb\" />\n      </geometry>\n      <material name=\"franka_pearl\">\n        <color rgba=\"0.902 0.922 0.929 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_leftfinger_visual_1\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_finger_1.glb\" />\n      </geometry>\n      <material name=\"franka_graphite\">\n        <color rgba=\"0.251 0.251 0.251 1\" />\n      </material>\n    </visual>\n    <collision>\n      <origin rpy=\"0 0 0\" xyz=\"0 18.5e-3 11e-3\" />\n      <geometry>\n        <box size=\"22e-3 15e-3 20e-3\" />\n      </geometry>\n    </collision>\n    <collision>\n      <origin rpy=\"0 0 0\" xyz=\"0 6.8e-3 2.2e-3\" />\n      <geometry>\n        <box size=\"22e-3 8.8e-3 3.8e-3\" />\n      </geometry>\n    </collision>\n    <collision>\n      <origin rpy=\"0.5235987755982988 0 0\" xyz=\"0 15.9e-3 28.35e-3\" />\n      <geometry>\n        <box size=\"17.5e-3 7e-3 23.5e-3\" />\n      </geometry>\n    </collision>\n    <collision>\n      <origin rpy=\"0 0 0\" xyz=\"0 7.58e-3 45.25e-3\" />\n      <geometry>\n        <box size=\"17.5e-3 15.2e-3 18.5e-3\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"0 0.0152850 0.0219675\" />\n      <mass value=\"0.0291\" />\n      <inertia ixx=\"8.49e-06\" ixy=\"0.0\" ixz=\"0.0\" iyy=\"8.53e-06\" iyz=\"-1.06e-06\" izz=\"1.77e-06\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_hand_tcp\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0.3070196, 0.000000011175871, 0.4868697)\n        quatf xformOp:orient = (0.000000000008391511, 1, 0.00019910934, 0.00000004214685)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_hand_tcp\"\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_hand_tcp\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_hand_tcp\"'/>\n</MetadataSet>"
+      },
+      "visuals": 0
+    },
+    {
+      "collisions": 4,
+      "home": [
+        0.30703550577163696,
+        -0.039999984204769135,
+        0.5318697094917297
+      ],
+      "inertial": {
+        "axes": [
+          [
+            0.0,
+            0.9884781488686415,
+            -0.15136363238646167
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.15136363238646167,
+            0.9884781488686415
+          ]
+        ],
+        "com": [
+          0.0,
+          0.015285000205039978,
+          0.02196750044822693
+        ],
+        "mass": 0.0291,
+        "origin_rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "principal": [
+          8.692315626818143e-6,
+          8.49e-6,
+          1.607684373181859e-6
+        ]
+      },
+      "name": "fer_leftfinger",
+      "rosetta": {
+        "urdf": "<link name=\"fer_leftfinger\">\n    <visual name=\"fer_leftfinger_visual_0\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_finger_0.glb\" />\n      </geometry>\n      <material name=\"franka_pearl\">\n        <color rgba=\"0.902 0.922 0.929 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_leftfinger_visual_1\">\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_finger_1.glb\" />\n      </geometry>\n      <material name=\"franka_graphite\">\n        <color rgba=\"0.251 0.251 0.251 1\" />\n      </material>\n    </visual>\n    <collision>\n      <origin rpy=\"0 0 0\" xyz=\"0 18.5e-3 11e-3\" />\n      <geometry>\n        <box size=\"22e-3 15e-3 20e-3\" />\n      </geometry>\n    </collision>\n    <collision>\n      <origin rpy=\"0 0 0\" xyz=\"0 6.8e-3 2.2e-3\" />\n      <geometry>\n        <box size=\"22e-3 8.8e-3 3.8e-3\" />\n      </geometry>\n    </collision>\n    <collision>\n      <origin rpy=\"0.5235987755982988 0 0\" xyz=\"0 15.9e-3 28.35e-3\" />\n      <geometry>\n        <box size=\"17.5e-3 7e-3 23.5e-3\" />\n      </geometry>\n    </collision>\n    <collision>\n      <origin rpy=\"0 0 0\" xyz=\"0 7.58e-3 45.25e-3\" />\n      <geometry>\n        <box size=\"17.5e-3 15.2e-3 18.5e-3\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"0 0.0152850 0.0219675\" />\n      <mass value=\"0.0291\" />\n      <inertia ixx=\"8.49e-06\" ixy=\"0.0\" ixz=\"0.0\" iyy=\"8.53e-06\" iyz=\"-1.06e-06\" izz=\"1.77e-06\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_leftfinger\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\", \"PhysicsMassAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0.3070355, -0.039999984, 0.5318697)\n        quatf xformOp:orient = (0.000000000008391511, 1, 0.00019910934, 0.00000004214685)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_leftfinger\"\n        float physics:mass = 0.0291\n        point3f physics:centerOfMass = (0, 0.015285, 0.0219675)\n        float3 physics:diagonalInertia = (0.000008692315626818143, 0.00000849, 0.000001607684373181859)\n        quatf physics:principalAxes = (0.053669943011332114, 0.7050670444838282, 0.7050670444838282, -0.053669943011332114)\n\n        def Xform \"visuals\"\n        {\n            def Mesh \"visual_0\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/hand_finger_0.glb@\n                color3f[] primvars:displayColor = [(0.902, 0.922, 0.929)]\n            }\n            def Mesh \"visual_1\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/hand_finger_1.glb@\n                color3f[] primvars:displayColor = [(0.251, 0.251, 0.251)]\n            }\n        }\n\n        def Xform \"collisions\"\n        {\n            def Cube \"collision_0\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0.0185, 0.011)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                float3 xformOp:scale = (0.022, 0.015, 0.02)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\", \"xformOp:scale\"]\n                double size = 1\n                uniform token purpose = \"guide\"\n            }\n            def Cube \"collision_1\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0.0068, 0.0022)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                float3 xformOp:scale = (0.022, 0.0088, 0.0038)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\", \"xformOp:scale\"]\n                double size = 1\n                uniform token purpose = \"guide\"\n            }\n            def Cube \"collision_2\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0.0159, 0.02835)\n                quatf xformOp:orient = (0.96592593, 0.25881907, 0, 0)\n                float3 xformOp:scale = (0.0175, 0.007, 0.0235)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\", \"xformOp:scale\"]\n                double size = 1\n                uniform token purpose = \"guide\"\n            }\n            def Cube \"collision_3\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0.00758, 0.04525)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                float3 xformOp:scale = (0.0175, 0.0152, 0.0185)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\", \"xformOp:scale\"]\n                double size = 1\n                uniform token purpose = \"guide\"\n            }\n        }\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_leftfinger\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_leftfinger\"'/>\n<MetadataSet containerField='value' name='urdf.inertial'>\n<MetadataDouble containerField='value' name='mass' value='0.0291'/>\n<MetadataFloat containerField='value' name='origin' value='0 0.015285 0.0219675 0 0 0 1'/>\n<MetadataDouble containerField='value' name='inertia' value='0.00000849 0 0 0.00000853 -0.00000106 0.00000177'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "visuals": 2
+    },
+    {
+      "collisions": 4,
+      "home": [
+        0.3070036768913269,
+        0.040000010281801224,
+        0.5318697094917297
+      ],
+      "inertial": {
+        "axes": [
+          [
+            0.0,
+            0.9884781488686415,
+            -0.15136363238646167
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.15136363238646167,
+            0.9884781488686415
+          ]
+        ],
+        "com": [
+          0.0,
+          0.015285000205039978,
+          0.02196750044822693
+        ],
+        "mass": 0.0291,
+        "origin_rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "principal": [
+          8.692315626818143e-6,
+          8.49e-6,
+          1.607684373181859e-6
+        ]
+      },
+      "name": "fer_rightfinger",
+      "rosetta": {
+        "urdf": "<link name=\"fer_rightfinger\">\n    <visual name=\"fer_rightfinger_visual_0\">\n      <origin rpy=\"0 0 0\" xyz=\"0 0 0\" />\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_finger_0.glb\" />\n      </geometry>\n      <material name=\"franka_pearl\">\n        <color rgba=\"0.902 0.922 0.929 1\" />\n      </material>\n    </visual>\n    <visual name=\"fer_rightfinger_visual_1\">\n      <origin rpy=\"0 0 0\" xyz=\"0 0 0\" />\n      <geometry>\n        <mesh filename=\"package://franka_description/meshes/x3d/hand_finger_1.glb\" />\n      </geometry>\n      <material name=\"franka_graphite\">\n        <color rgba=\"0.251 0.251 0.251 1\" />\n      </material>\n    </visual>\n    <collision>\n      <origin rpy=\"0 0 0\" xyz=\"0 18.5e-3 11e-3\" />\n      <geometry>\n        <box size=\"22e-3 15e-3 20e-3\" />\n      </geometry>\n    </collision>\n    <collision>\n      <origin rpy=\"0 0 0\" xyz=\"0 6.8e-3 2.2e-3\" />\n      <geometry>\n        <box size=\"22e-3 8.8e-3 3.8e-3\" />\n      </geometry>\n    </collision>\n    <collision>\n      <origin rpy=\"-0.5235987755982988 0 3.141592653589793\" xyz=\"0 15.9e-3 28.35e-3\" />\n      <geometry>\n        <box size=\"17.5e-3 7e-3 23.5e-3\" />\n      </geometry>\n    </collision>\n    <collision>\n      <origin rpy=\"0 0 0\" xyz=\"0 7.58e-3 45.25e-3\" />\n      <geometry>\n        <box size=\"17.5e-3 15.2e-3 18.5e-3\" />\n      </geometry>\n    </collision>\n    <inertial>\n      <origin rpy=\"0 0 0\" xyz=\"0 0.0152850 0.0219675\" />\n      <mass value=\"0.0291\" />\n      <inertia ixx=\"8.49e-06\" ixy=\"0.0\" ixz=\"0.0\" iyy=\"8.53e-06\" iyz=\"-1.06e-06\" izz=\"1.77e-06\" />\n    </inertial>\n  </link>",
+        "usd": "    def Xform \"fer_rightfinger\" (\n        prepend apiSchemas = [\"PhysicsRigidBodyAPI\", \"PhysicsMassAPI\"]\n    )\n    {\n        double3 xformOp:translate = (0.30700368, 0.04000001, 0.5318697)\n        quatf xformOp:orient = (-0.00000004214685, 0.00019906563, -1, 0.000000000008389668)\n        uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n        custom string x3drobotics:urdf_link = \"fer_rightfinger\"\n        float physics:mass = 0.0291\n        point3f physics:centerOfMass = (0, 0.015285, 0.0219675)\n        float3 physics:diagonalInertia = (0.000008692315626818143, 0.00000849, 0.000001607684373181859)\n        quatf physics:principalAxes = (0.053669943011332114, 0.7050670444838282, 0.7050670444838282, -0.053669943011332114)\n\n        def Xform \"visuals\"\n        {\n            def Mesh \"visual_0\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/hand_finger_0.glb@\n                color3f[] primvars:displayColor = [(0.902, 0.922, 0.929)]\n            }\n            def Mesh \"visual_1\" \n            {\n                double3 xformOp:translate = (0, 0, 0)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\"]\n                uniform token orientation = \"rightHanded\"\n                uniform token subdivisionScheme = \"none\"\n                custom asset x3drobotics:source = @package://franka_description/meshes/x3d/hand_finger_1.glb@\n                color3f[] primvars:displayColor = [(0.251, 0.251, 0.251)]\n            }\n        }\n\n        def Xform \"collisions\"\n        {\n            def Cube \"collision_0\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0.0185, 0.011)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                float3 xformOp:scale = (0.022, 0.015, 0.02)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\", \"xformOp:scale\"]\n                double size = 1\n                uniform token purpose = \"guide\"\n            }\n            def Cube \"collision_1\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0.0068, 0.0022)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                float3 xformOp:scale = (0.022, 0.0088, 0.0038)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\", \"xformOp:scale\"]\n                double size = 1\n                uniform token purpose = \"guide\"\n            }\n            def Cube \"collision_2\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0.0159, 0.02835)\n                quatf xformOp:orient = (-0.000000042221963, 0.000000011313341, -0.25881907, 0.96592593)\n                float3 xformOp:scale = (0.0175, 0.007, 0.0235)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\", \"xformOp:scale\"]\n                double size = 1\n                uniform token purpose = \"guide\"\n            }\n            def Cube \"collision_3\" (\n                prepend apiSchemas = [\"PhysicsCollisionAPI\"]\n            )\n            {\n                double3 xformOp:translate = (0, 0.00758, 0.04525)\n                quatf xformOp:orient = (1, 0, 0, 0)\n                float3 xformOp:scale = (0.0175, 0.0152, 0.0185)\n                uniform token[] xformOpOrder = [\"xformOp:translate\", \"xformOp:orient\", \"xformOp:scale\"]\n                double size = 1\n                uniform token purpose = \"guide\"\n            }\n        }\n    }",
+        "x3d": "<MetadataSet containerField='metadata' name='org.x3d.robotics.link'>\n<MetadataString containerField='value' name='urdf.link_name' value='\"fer_rightfinger\"'/>\n<MetadataString containerField='value' name='usd.prim_path' value='\"/Robot/fer_rightfinger\"'/>\n<MetadataSet containerField='value' name='urdf.inertial'>\n<MetadataDouble containerField='value' name='mass' value='0.0291'/>\n<MetadataFloat containerField='value' name='origin' value='0 0.015285 0.0219675 0 0 0 1'/>\n<MetadataDouble containerField='value' name='inertia' value='0.00000849 0 0 0.00000853 -0.00000106 0.00000177'/>\n</MetadataSet>\n</MetadataSet>"
+      },
+      "visuals": 2
+    }
+  ],
+  "robot": "fer",
+  "root": "base",
+  "schema": "urn:x3d-robotics:2",
+  "tip": "fer_hand_tcp",
+  "total_mass": 16.89513
+}

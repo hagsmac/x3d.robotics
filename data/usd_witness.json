@@ -1,0 +1,46 @@
+{
+ "usd_version": "0.26.11",
+ "checks": [
+  {
+   "name": "default prim + units",
+   "ok": true,
+   "detail": "defaultPrim=/fer metersPerUnit=1.0 upAxis=Z"
+  },
+  {
+   "name": "articulation root",
+   "ok": true,
+   "detail": "['PhysicsArticulationRootAPI']"
+  },
+  {
+   "name": "rigid bodies = URDF links",
+   "ok": true,
+   "detail": "26 bodies, 26 links"
+  },
+  {
+   "name": "total mass",
+   "ok": true,
+   "detail": "USD 16.89513 kg, URDF 16.89513 kg"
+  },
+  {
+   "name": "body placement = Rust FK (home pose)",
+   "ok": true,
+   "detail": "worst 2.35e-08 m"
+  },
+  {
+   "name": "joint frames close at the posed values",
+   "ok": true,
+   "detail": "25 joints, worst matrix residual 5.05e-07; types {'PhysicsFixedJoint': 17, 'PhysicsRevoluteJoint': 7, 'PhysicsPrismaticJoint': 2}"
+  },
+  {
+   "name": "UsdPhysics parser",
+   "ok": true,
+   "detail": "descriptors {'CubeShape': 8, 'MeshShape': 9, 'Articulation': 1, 'RigidBody': 26, 'FixedJoint': 17, 'RevoluteJoint': 7, 'PrismaticJoint': 2}"
+  },
+  {
+   "name": "meshes inlined",
+   "ok": true,
+   "detail": "36 UsdGeom.Mesh prims"
+  }
+ ],
+ "ok": true
+}
